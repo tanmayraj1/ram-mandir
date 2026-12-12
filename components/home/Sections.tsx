@@ -256,7 +256,7 @@ export function Campaigns() {
       <div className="wrap mt-12 flex flex-col gap-[22px]">
         {expansion && <CampaignCard c={expansion} href={`/campaigns/${expansion.slug}`} />}
         {bhojan && <CampaignCard c={bhojan} href={`/campaigns/${bhojan.slug}`} />}
-        {shoebox && <CampaignCard c={shoebox} href="/campaigns" />}
+        {shoebox && <CampaignCard c={shoebox} href={`/campaigns/${shoebox.slug}`} />}
       </div>
     </section>
   );

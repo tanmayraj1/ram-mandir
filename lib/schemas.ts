@@ -71,10 +71,3 @@ export const hallSchema = z.object({
   website: trap,
 });
 export type HallValues = z.input<typeof hallSchema>;
-
-export const pledgeSchema = z.object({
-  name: z.string().trim().min(2, 'Enter your name.'),
-  email,
-  website: trap,
-});
-export type PledgeValues = z.input<typeof pledgeSchema>;
