@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Classes portal</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Merriweather:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFF8F4;color:#2B3138;font:16px/1.6 'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box}a{color:#C2410C}a:hover{color:#9A3412}
+h1,h2,h3{font-family:Merriweather,Georgia,serif;font-weight:400;margin:0;color:#181E24;line-height:1.25}p{margin:0}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:6px 7px 6px 22px;border-radius:999px;background:#D63F0B;color:#fff;font:600 15px 'DM Sans',sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#B8350A;color:#fff}
+.ar{width:34px;height:34px;border-radius:50%;background:#fff;color:#D63F0B;display:grid;place-items:center;flex:none}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;border:1px solid #F1E2D9;border-radius:20px;background:#fff;font-size:15px}
+.t th,.t td{padding:14px 18px;text-align:left;border-bottom:1px solid #F3E7E0}
+.t thead th{background:#FFF1EA;font-size:13px;font-weight:600;color:#3A4048}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
+.spin{animation:spin 60s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="width: 100%; overflow: hidden">
+<dc-import name="Header" active="None" hint-size="100%,136px"></dc-import>
+
+<section style="position: relative; overflow: hidden; background: #14302B; padding: 56px 0 64px">
+<div style="position: absolute; right: -60px; top: -80px"><dc-import name="Chakra" size="{{ 340 }}" color="#E0A526" opacity="{{ 0.16 }}" tilt="{{ 40 }}" hint-size="340px,340px"></dc-import></div>
+<div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 0 24px 0 220px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<div><div style="font-size: 14px; color: #CFDAD6">Classes and cultural programs portal · Sample data</div><h1 style="font-size: 38px; color: #FFFFFF">Namaste, [Student or parent name]</h1></div>
+<a class="btn" href="Courses.dc.html">Enroll in a new class<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a>
+</div>
+</section>
+
+<div style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 100px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<nav aria-label="Classes portal" style="flex: 1 1 220px; background: #FFFFFF; border: 1px solid #F1E2D9; border-radius: 24px; padding: 14px; display: flex; flex-direction: column; gap: 4px">
+<a href="#classes" style="min-height: 46px; display: flex; align-items: center; padding: 0 16px; border-radius: 14px; background: #D63F0B; color: #FFFFFF; text-decoration: none; font-weight: 600">My classes</a>
+<a href="#timetable" style="min-height: 46px; display: flex; align-items: center; padding: 0 16px; border-radius: 14px; color: #181E24; text-decoration: none">Weekly timetable</a>
+<a href="#cultural" style="min-height: 46px; display: flex; align-items: center; padding: 0 16px; border-radius: 14px; color: #181E24; text-decoration: none">Cultural programs</a>
+<a href="#materials" style="min-height: 46px; display: flex; align-items: center; padding: 0 16px; border-radius: 14px; color: #181E24; text-decoration: none">Materials and certificates</a>
+<a href="DonorPortal.dc.html" style="min-height: 46px; display: flex; align-items: center; padding: 0 16px; border-radius: 14px; color: #181E24; text-decoration: none">Switch to donation portal</a>
+<a href="Login.dc.html" style="min-height: 46px; display: flex; align-items: center; padding: 0 16px; border-radius: 14px; color: #5B626A; text-decoration: none">Sign out</a>
+</nav>
+
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 32px">
+<div style="position: relative; overflow: hidden; background: #D63F0B; color: #FFFFFF; border-radius: 28px; padding: 28px 30px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 14px; display: inline-flex; align-items: center; gap: 8px"><span style="width: 10px; height: 10px; border-radius: 50%; background: #FFFFFF"></span>Next live class · starts in 40 minutes</span>
+<span style="font-family: Merriweather, Georgia, serif; font-size: 28px">Tabla, Beginner batch</span>
+<span style="font-size: 15px">Today · 6:30 PM to 7:30 PM · Online with [Teacher name]</span>
+</div>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 6px">
+<a href="https://meet.google.com/" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 22px; border-radius: 999px; background: #FFFFFF; color: #181E24; font-weight: 700; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#14302B" stroke-width="2" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"></rect><path d="m16 10 6-4v12l-6-4"></path></svg>Join on Google Meet</a>
+<span style="font-size: 13px">The link opens 15 minutes before class</span>
+</div>
+</div>
+
+<section id="classes" style="display: flex; flex-direction: column; gap: 14px">
+<h2 style="font-size: 28px">My classes</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px">
+<article style="background: #FFFFFF; border: 1px solid #F1E2D9; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: #E7F0EE; color: #14302B">Online via Google Meet</span><span style="font-size: 13px; color: #5B626A">2025-26</span></div>
+<h3 style="font-size: 21px">Tabla, Beginner batch</h3>
+<p style="font-size: 14px; color: #5B626A">Thursdays 6:30 PM · [Teacher name]</p>
+<div style="display: flex; justify-content: space-between; font-size: 14px"><span>Attendance</span><span style="font-weight: 600">11 of 12</span></div>
+<div style="height: 6px; border-radius: 6px; background: #F3E7E0"><div style="width: 92%; height: 100%; border-radius: 6px; background: #14302B"></div></div>
+<div style="display: flex; justify-content: space-between; font-size: 14px; color: #5B626A"><span>Fee</span><span style="color: #14302B; font-weight: 600">Paid</span></div>
+</article>
+<article style="background: #FFFFFF; border: 1px solid #F1E2D9; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: #FFF1EA; color: #9A3412">At the mandir</span><span style="font-size: 13px; color: #5B626A">2025-26</span></div>
+<h3 style="font-size: 21px">Baal Vihaar</h3>
+<p style="font-size: 14px; color: #5B626A">Sundays [TIME] · [Teacher name]</p>
+<div style="display: flex; justify-content: space-between; font-size: 14px"><span>Attendance</span><span style="font-weight: 600">9 of 10</span></div>
+<div style="height: 6px; border-radius: 6px; background: #F3E7E0"><div style="width: 90%; height: 100%; border-radius: 6px; background: #14302B"></div></div>
+<div style="display: flex; justify-content: space-between; font-size: 14px; color: #5B626A"><span>Fee</span><span style="color: #B8350A; font-weight: 600">Due [DATE]</span></div>
+</article>
+</div>
+</section>
+
+<section id="timetable" style="display: flex; flex-direction: column; gap: 14px">
+<h2 style="font-size: 28px">Weekly timetable</h2>
+<div style="overflow-x: auto">
+<table class="t">
+<thead><tr><th scope="col" style="width: 16%">Day</th><th scope="col" style="width: 30%">Class</th><th scope="col" style="width: 20%">Time</th><th scope="col" style="width: 16%">Mode</th><th scope="col" style="width: 18%; text-align: right">Join</th></tr></thead>
+<tbody>
+<tr><th scope="row" style="font-weight: 600">Thursday</th><td>Tabla, Beginner batch</td><td>6:30 PM to 7:30 PM</td><td>Online</td><td style="text-align: right"><a href="https://meet.google.com/" style="font-weight: 600">Google Meet</a></td></tr>
+<tr><th scope="row" style="font-weight: 600">Sunday</th><td>Baal Vihaar</td><td>[TIME]</td><td>At the mandir</td><td style="text-align: right; color: #5B626A">In person</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="cultural" style="display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px"><h2 style="font-size: 28px">Cultural programs</h2><span style="font-size: 14px; color: #5B626A">Performances and activities open to your classes</span></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px">
+<article style="background: #14302B; color: #FFFFFF; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 13px; color: #FDBA74; font-weight: 600">[DATE] · Main hall</span>
+<h3 style="font-size: 21px; color: #FFFFFF">Diwali Show</h3>
+<p style="font-size: 14px; color: #D9E2DF">Tabla and Kathak students perform. Rehearsals at the mandir on [DATES].</p>
+<button type="button" style="align-self: flex-start; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 0; background: #FFFFFF; color: #181E24; font: 600 14px 'DM Sans', sans-serif; cursor: pointer">Register to perform</button>
+</article>
+<article style="background: #FFFFFF; border: 1px solid #F1E2D9; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 13px; color: #B8350A; font-weight: 600">[DATE] · Main hall</span>
+<h3 style="font-size: 21px">Navratri Garba</h3>
+<p style="font-size: 14px; color: #5B626A">Families and students welcome. Registration helps us plan seating.</p>
+<button type="button" style="align-self: flex-start; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 0; background: #D63F0B; color: #FFFFFF; font: 600 14px 'DM Sans', sans-serif; cursor: pointer">Register</button>
+</article>
+</div>
+</section>
+
+<section id="materials" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px">
+<div style="background: #FFFFFF; border: 1px solid #F1E2D9; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="font-size: 21px">Class materials</h3>
+<a href="#materials" style="font-weight: 600">Tabla bols practice sheet (PDF)</a>
+<a href="#materials" style="font-weight: 600">Baal Vihaar story of the week</a>
+<a href="#materials" style="font-weight: 600">Recording of last class</a>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #F1E2D9; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="font-size: 21px">Certificates</h3>
+<p style="font-size: 14px; color: #5B626A">Certificates appear here at the end of each term.</p>
+<a href="#materials" style="font-weight: 600">Hindi, Level 1 · 2024-25 (PDF)</a>
+</div>
+</section>
+</div>
+</div>
+
+<dc-import name="Footer" hint-size="100%,540px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2400}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

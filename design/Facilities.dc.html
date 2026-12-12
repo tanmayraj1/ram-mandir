@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Banquet hall and disposition of ashes</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Merriweather:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff;color:#2B3138;font:16px/1.6 'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box}em,i{font-style:normal}a{color:#C2410C}a:hover{color:#9A3412}
+h1,h2,h3{font-family:Merriweather,Georgia,serif;font-weight:400;margin:0;color:#181E24;line-height:1.25}
+h2{font-size:clamp(32px,3.4vw,46px)}p{margin:0}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:6px 7px 6px 22px;border-radius:999px;background:#D63F0B;color:#fff;font:600 15px 'DM Sans',sans-serif;text-decoration:none;border:0;cursor:pointer;width:max-content}
+.ar{width:34px;height:34px;border-radius:50%;background:#fff;color:#D63F0B;display:grid;place-items:center;flex:none}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:5px 14px 5px 5px;border-radius:999px;background:#FFF1EA;color:#181E24;font-size:14px;font-weight:500;width:max-content}
+.chip i{width:24px;height:24px;border-radius:50%;background:#D63F0B;display:grid;place-items:center}
+.am{display:flex;align-items:center;gap:10px;padding:14px 16px;border-radius:18px;background:#FFF1EA;font-weight:500;color:#181E24}
+.am span{width:10px;height:10px;border-radius:50%;background:#D63F0B;flex:none}
+.site{border:1px solid #F1E2D9;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:8px;background:#fff}
+.site b{font:400 30px Merriweather,serif;color:#D63F0B}
+.spin{animation:spin 60s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+@supports (animation-timeline:view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 26%}}
+@keyframes rv{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="width: 100%; overflow: hidden">
+<dc-import name="Header" active="Services" hint-size="100%,136px"></dc-import>
+<dc-import name="PageHero" title="Facilities" crumb="Banquet Hall and Disposition of Ashes" hint-size="100%,400px"></dc-import>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 90px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 40px; align-items: start">
+<div class="rv" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+<div data-picture-slot style="grid-column: 1 / -1; aspect-ratio: 16 / 10; border-radius: 28px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Banquet hall photo</div>
+<div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 22px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Mandap</div>
+<div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 22px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Stage</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 18px">
+<span class="chip rv"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2c2 4 5 6 5 10a5 5 0 0 1-10 0c0-4 3-6 5-10z"></path></svg></i>Banquet hall</span>
+<h2 class="rv">A hall for weddings and celebrations</h2>
+<p class="rv" style="color: #5B626A">Located inside the mandir, the banquet hall hosts weddings and religious and social events.</p>
+<div class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px">
+<div class="am"><span></span>Stage</div><div class="am"><span></span>Microphone and sound system</div><div class="am"><span></span>Tables and chairs</div><div class="am"><span></span>Mandap and decorations</div><div class="am"><span></span>Food warmer</div><div class="am"><span></span>Bridal room</div>
+</div>
+<div class="rv" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<div style="border: 1px solid #F1E2D9; border-radius: 20px; padding: 16px 18px"><div style="font-size: 13px; color: #5B626A">Capacity</div><div style="font-family: Merriweather, Georgia, serif; font-size: 22px; color: #181E24">[GUESTS]</div></div>
+<div style="border: 1px solid #F1E2D9; border-radius: 20px; padding: 16px 18px"><div style="font-size: 13px; color: #5B626A">Rental from</div><div style="font-family: Merriweather, Georgia, serif; font-size: 22px; color: #181E24">[RATE]</div></div>
+</div>
+<div class="rv" style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center"><a class="btn" href="Contact.dc.html">Request a booking<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a><span style="color: #5B626A">or call 905-696-8886</span></div>
+</div>
+</section>
+
+<section style="position: relative; overflow: hidden; background: #14302B; padding: 100px 0">
+<div style="position: absolute; left: -140px; top: 60px"><dc-import name="Chakra" size="{{ 460 }}" color="#E0A526" opacity="{{ 0.12 }}" tilt="{{ 55 }}" speed="{{ 90 }}" hint-size="460px,460px"></dc-import></div>
+<div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 720px">
+<span class="chip rv" style="background: #1F453E; color: #FFFFFF"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2c2 4 5 6 5 10a5 5 0 0 1-10 0c0-4 3-6 5-10z"></path></svg></i>Disposition of ashes</span>
+<h2 class="rv" style="color: #FFFFFF">Approved sites for the disposition of ashes</h2>
+<p class="rv" style="color: #D9E2DF">Five sites approved by the Hindu Federation, with directions for each.</p>
+</div>
+<div class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 18px">
+<div class="site"><b>01</b><h3 style="font-size: 20px">Peak Trail Open Space, Pickering</h3><p style="font-size: 15px; color: #5B626A">Bottom of Squires Beach Road, adopted by Devi Mandir. From the 401, exit Brock Road south, left on Bayly Street, right on Squires Beach Road. Find the AUM sign and the gravel ramp to the lake.</p></div>
+<div class="site"><b>02</b><h3 style="font-size: 20px">Lake Ontario by boat</h3><p style="font-size: 15px; color: #5B626A">Arranged with Harbourfront Centre Sailing and Power Boating, 275 Queens Quay West, Toronto. Call 416-203-3000 to book.</p></div>
+<div class="site"><b>03</b><h3 style="font-size: 20px">Half Moon Valley Trail, Bronte Creek</h3><p style="font-size: 15px; color: #5B626A">1219 Burloak Drive, Oakville. From the QEW take Burloak Drive north; the entrance is about 1 km on the right. Use parking lot F.</p></div>
+<div class="site"><b>04</b><h3 style="font-size: 20px">McNab Park, Norval</h3><p style="font-size: 15px; color: #5B626A">Highway 7 and Noble Street, Halton Hills. Very small, few parking spots and no amenities; suits small private ceremonies.</p></div>
+<div class="site"><b>05</b><h3 style="font-size: 20px">Ontario Khalsa Darbar</h3><p style="font-size: 15px; color: #5B626A">7080 Dixie Road, Mississauga. Call 905-670-3311 ahead to register.</p></div>
+<div class="site" style="background: #D63F0B; border-color: #D63F0B"><h3 style="font-size: 20px; color: #FFFFFF">Rules to follow on site</h3><p style="font-size: 15px; color: #FFF1EA">[Site rules to be added by the mandir office.]</p><a href="Contact.dc.html" style="color: #FFFFFF; font-weight: 600">Ask the office about a ceremony</a></div>
+</div>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,540px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

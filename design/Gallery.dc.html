@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gallery</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Merriweather:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff;color:#2B3138;font:16px/1.6 'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box}a{color:#C2410C}a:hover{color:#9A3412}
+h1,h2,h3{font-family:Merriweather,Georgia,serif;font-weight:400;margin:0;color:#181E24;line-height:1.25}p{margin:0}
+.al{text-decoration:none;color:#181E24;display:flex;flex-direction:column;gap:10px}
+.al span{font:400 19px Merriweather,serif}.al small{font-size:14px;color:#5B626A}
+.ps{aspect-ratio:1/1;border-radius:24px;background:#EAD9CE;color:#6B4A36;display:grid;place-items:center;font-weight:600}
+.spin{animation:spin 60s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+@supports (animation-timeline:view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 26%}}
+@keyframes rv{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="width: 100%; overflow: hidden">
+<dc-import name="Header" active="None" hint-size="100%,136px"></dc-import>
+<dc-import name="PageHero" title="Gallery" crumb="Gallery" hint-size="100%,400px"></dc-import>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 80px; display: flex; flex-direction: column; gap: 28px">
+<h2 class="rv" style="font-size: clamp(30px, 3vw, 42px)">Albums</h2>
+<div class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 20px">
+<a class="al" href="#photos"><div data-picture-slot style="aspect-ratio: 4 / 3; border-radius: 22px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Holi 2024 cover</div><span>Holi Celebration 2024</span><small>Photo album</small></a>
+<a class="al" href="#photos"><div data-picture-slot style="aspect-ratio: 4 / 3; border-radius: 22px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Seniors dinner 2023 cover</div><span>Seniors Dinner 2023</span><small>Photo album</small></a>
+<a class="al" href="#photos"><div data-picture-slot style="aspect-ratio: 4 / 3; border-radius: 22px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Seniors dinner 2022 cover</div><span>Seniors Dinner 2022</span><small>Photo album</small></a>
+<a class="al" href="LiveDarshan.dc.html"><div data-picture-slot style="aspect-ratio: 4 / 3; border-radius: 22px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Video cover</div><span>Pandit Sharma's messages</span><small>Shivratri, New Year and Navratri videos</small></a>
+</div>
+</section>
+
+<section id="photos" style="background: #FFF8F4; padding: 80px 0 100px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px">
+<h2 class="rv" style="font-size: clamp(30px, 3vw, 42px)">Holi Celebration 2024</h2>
+<div role="group" aria-label="Filter photos" style="display: flex; flex-wrap: wrap; gap: 10px"><button type="button" aria-pressed="true" style="min-height: 44px; padding: 0 20px; border-radius: 999px; border: 0; background: #D63F0B; color: #FFFFFF; font: 600 15px 'DM Sans', sans-serif">All</button><button type="button" aria-pressed="false" style="min-height: 44px; padding: 0 20px; border-radius: 999px; border: 0; background: #FFFFFF; color: #181E24; font: 500 15px 'DM Sans', sans-serif">Festivals</button><button type="button" aria-pressed="false" style="min-height: 44px; padding: 0 20px; border-radius: 999px; border: 0; background: #FFFFFF; color: #181E24; font: 500 15px 'DM Sans', sans-serif">Seniors</button><button type="button" aria-pressed="false" style="min-height: 44px; padding: 0 20px; border-radius: 999px; border: 0; background: #FFFFFF; color: #181E24; font: 500 15px 'DM Sans', sans-serif">Hall</button></div>
+</div>
+<div class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 18px">
+<div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Photo</div><div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Photo</div><div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Photo</div>
+<div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Photo</div><div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Photo</div><div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Photo</div>
+<div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Photo</div><div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Photo</div><div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Photo</div>
+</div>
+<nav aria-label="Pages" style="display: flex; justify-content: center; gap: 10px"><a href="#photos" aria-current="page" style="width: 44px; height: 44px; border-radius: 50%; background: #D63F0B; color: #FFFFFF; display: grid; place-items: center; text-decoration: none; font-weight: 600">1</a><a href="#photos" style="width: 44px; height: 44px; border-radius: 50%; background: #FFFFFF; color: #181E24; display: grid; place-items: center; text-decoration: none">2</a><a href="#photos" style="min-height: 44px; padding: 0 18px; border-radius: 999px; background: #FFFFFF; color: #181E24; display: flex; align-items: center; text-decoration: none">Next page</a></nav>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,540px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3100}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

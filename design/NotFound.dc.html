@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Page not found</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Merriweather:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff;color:#2B3138;font:16px/1.6 'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box}a{color:#C2410C}
+h1,h2{font-family:Merriweather,Georgia,serif;font-weight:400;margin:0;color:#181E24;line-height:1.25}p{margin:0}
+.spin{animation:spin 60s linear infinite}.flick{animation:flick 1.6s ease-in-out infinite;transform-origin:50% 100%;transform-box:fill-box}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes flick{50%{transform:scale(.9,1.08) skewX(-4deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="width: 100%; overflow: hidden">
+<dc-import name="Header" active="None" hint-size="100%,136px"></dc-import>
+<dc-import name="PageHero" title="Page Not Found" crumb="Error" hint-size="100%,400px"></dc-import>
+<section style="max-width: 800px; margin: 0 auto; padding: 40px 24px 110px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
+<div style="position: relative; width: 320px; height: 320px; display: grid; place-items: center">
+<div style="position: absolute; inset: 0"><dc-import name="Chakra" size="{{ 320 }}" color="#D63F0B" opacity="{{ 0.18 }}" tilt="{{ 50 }}" speed="{{ 30 }}" hint-size="320px,320px"></dc-import></div>
+<span style="position: relative; font-family: Merriweather, Georgia, serif; font-size: 110px; color: #14302B">404</span>
+</div>
+<h2 style="font-size: 44px">This page could not be found</h2>
+<p style="color: #5B626A">The page you are looking for may have moved. Try the home page or the aarti timings.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px">
+<a href="Main.dc.html" style="display: inline-flex; align-items: center; gap: 12px; min-height: 52px; padding: 6px 7px 6px 22px; border-radius: 999px; background: #D63F0B; color: #FFFFFF; font-weight: 600; text-decoration: none">Back to home<span style="width: 34px; height: 34px; border-radius: 50%; background: #FFFFFF; color: #D63F0B; display: grid; place-items: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a>
+<a href="Timings.dc.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 22px; border-radius: 999px; box-shadow: inset 0 0 0 1px #EBCFC0; color: #181E24; font-weight: 600; text-decoration: none">Aarti timings</a>
+</div>
+</section>
+<dc-import name="Footer" hint-size="100%,540px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1800}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

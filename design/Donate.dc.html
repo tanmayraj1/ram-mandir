@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Donate</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Merriweather:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff;color:#2B3138;font:16px/1.6 'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box}em,i{font-style:normal}a{color:#C2410C}a:hover{color:#9A3412}
+h1,h2,h3{font-family:Merriweather,Georgia,serif;font-weight:400;margin:0;color:#181E24;line-height:1.25}
+h2{font-size:clamp(32px,3.4vw,46px)}p{margin:0}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:6px 7px 6px 22px;border-radius:999px;background:#D63F0B;color:#fff;font:600 15px 'DM Sans',sans-serif;text-decoration:none;border:0;cursor:pointer;width:max-content}
+.btn:hover{background:#B8350A;color:#fff}
+.ar{width:34px;height:34px;border-radius:50%;background:#fff;color:#D63F0B;display:grid;place-items:center;flex:none}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:5px 14px 5px 5px;border-radius:999px;background:#FFF1EA;color:#181E24;font-size:14px;font-weight:500;width:max-content}
+.chip i{width:24px;height:24px;border-radius:50%;background:#D63F0B;display:grid;place-items:center}
+.way{border:1px solid #F1E2D9;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:10px;background:#fff}
+.spin{animation:spin 60s linear infinite}.flick{animation:flick 1.6s ease-in-out infinite;transform-origin:50% 100%;transform-box:fill-box}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes flick{50%{transform:scale(.9,1.08) skewX(-4deg)}}
+@supports (animation-timeline:view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 26%}.sc{animation:spin linear both;animation-timeline:scroll(root)}}
+@keyframes rv{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="width: 100%; overflow: hidden">
+<dc-import name="Header" active="None" hint-size="100%,136px"></dc-import>
+<dc-import name="PageHero" title="Donation" crumb="Donation" hint-size="100%,400px"></dc-import>
+
+<section style="position: relative; padding: 40px 0 100px">
+<div style="position: absolute; left: -120px; top: 180px"><dc-import name="Diya" size="{{ 260 }}" hint-size="260px,260px"></dc-import></div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px">
+<span class="chip rv"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2c2 4 5 6 5 10a5 5 0 0 1-10 0c0-4 3-6 5-10z"></path></svg></i>Help and donate</span>
+<h2 class="rv">Our donation and support center</h2>
+<p class="rv" style="max-width: 640px; color: #5B626A">Your gift supports daily worship, festivals, classes, seniors and the mandir's expansion. Every online gift receives an official tax receipt by email.</p>
+</div>
+<form class="rv" style="position: relative; max-width: 760px; margin: 44px auto 0; border: 1px solid #F1E2D9; border-radius: 28px; padding: 36px; background: #FFFFFF; display: flex; flex-direction: column; gap: 22px">
+<h3 style="font-size: 28px">Make a donation</h3>
+<fieldset style="border: 0; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px"><legend style="font-size: 14px; font-weight: 600; margin-bottom: 10px">Choose a fund</legend>
+<sc-for list="{{funds}}" as="f" hint-placeholder-count="3"><button type="button" aria-pressed="{{f.on}}" onClick="{{f.pick}}" style="text-align: left; padding: 16px 18px; border-radius: 20px; border: 1.5px solid {{f.border}}; background: {{f.bg}}; cursor: pointer; display: flex; flex-direction: column; gap: 4px; font-family: 'DM Sans', sans-serif"><span style="font-family: Merriweather, Georgia, serif; font-size: 17px; color: #181E24">{{f.name}}</span><span style="font-size: 14px; color: #5B626A">{{f.line}}</span></button></sc-for>
+</fieldset>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
+<span style="font-size: 14px; font-weight: 600">How often</span>
+<div style="display: flex; gap: 6px; background: #FFF1EA; border-radius: 999px; padding: 4px">
+<sc-for list="{{freqs}}" as="q" hint-placeholder-count="2"><button type="button" aria-pressed="{{q.on}}" onClick="{{q.pick}}" style="min-height: 44px; padding: 0 20px; border-radius: 999px; border: 0; background: {{q.bg}}; color: {{q.fg}}; font: 600 14px 'DM Sans', sans-serif; cursor: pointer">{{q.name}}</button></sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 14px; font-weight: 600">Your donation</span>
+<div style="display: flex; align-items: center; gap: 12px; min-height: 56px; border-radius: 999px; background: #F5F5F6; padding: 6px"><span style="width: 44px; height: 44px; border-radius: 50%; background: #14302B; color: #FFFFFF; display: grid; place-items: center; font-weight: 700">$</span><span style="font-size: 18px; font-weight: 600; color: #181E24">{{amountText}}</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{amounts}}" as="m" hint-placeholder-count="5"><button type="button" aria-pressed="{{m.on}}" onClick="{{m.pick}}" style="min-width: 76px; min-height: 48px; padding: 0 18px; border-radius: 999px; border: 0; background: {{m.bg}}; color: {{m.fg}}; font: 600 15px 'DM Sans', sans-serif; cursor: pointer">{{m.label}}</button></sc-for>
+</div>
+</div>
+<a class="btn" href="https://www.kind-path.org/give/mississauga-s-ram-mandir">Continue to secure giving<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a>
+<p style="display: flex; gap: 10px; align-items: center; font-size: 14px; color: #5B626A"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#14302B" stroke-width="2" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.2 8 9 4.6-.8 8-4.5 8-9V6z"></path><path d="m9 12 2 2 4-4"></path></svg>Secure giving by KindPath. Card details are entered on the payment provider's page. Official receipt emailed automatically.</p>
+</form>
+</section>
+
+<section style="background: #FFF8F4; padding: 100px 0">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px"><span class="chip rv" style="background: #FFFFFF"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2c2 4 5 6 5 10a5 5 0 0 1-10 0c0-4 3-6 5-10z"></path></svg></i>More ways to give</span><h2 class="rv">Give in the way that suits you</h2></div>
+<div class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 20px">
+<div class="way"><h3 style="font-size: 22px">At the front office</h3><p style="color: #5B626A">Visit the front office and ask the administration assistant. We accept bank card, credit card, cash, cheque and e-transfer.</p></div>
+<div class="way"><h3 style="font-size: 22px">E-transfer</h3><p style="color: #5B626A">Send an Interac e-transfer to <a href="mailto:admin@rammandir.ca">admin@rammandir.ca</a> and include your name and fund in the message.</p></div>
+<div class="way" style="flex-direction: row; gap: 18px; align-items: center"><div data-picture-slot="contain" style="width: 120px; height: 120px; flex: none; border-radius: 16px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-size: 13px; font-weight: 600">QR code</div><div style="display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: 22px">Scan to donate</h3><p style="color: #5B626A">Scan the QR code at the mandir or here to open the giving page.</p></div></div>
+<div class="way" style="background: #14302B; border: 0"><h3 style="font-size: 22px; color: #FFFFFF">Pledge to the Expansion Project</h3><p style="color: #D9E2DF">Spread a larger gift over 12 to 36 months with gentle reminders.</p><a href="CampaignDetails.dc.html" style="color: #FDBA74; font-weight: 600">See the project</a></div>
+<div class="way"><h3 style="font-size: 22px">Sponsor an aarti or bhojan</h3><p style="color: #5B626A">Mark a birthday, anniversary or memorial by sponsoring a day's aarti or Preeti Bhoj.</p><a href="Services.dc.html" style="font-weight: 600">Choose a date</a></div>
+<div class="way"><h3 style="font-size: 22px">Become a member</h3><p style="color: #5B626A">Membership supports the mandir all year. [Membership tiers to be confirmed.]</p><a href="Login.dc.html" style="font-weight: 600">Join or renew</a></div>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 100px 24px">
+<div style="position: relative; overflow: hidden; background: #D63F0B; border-radius: 32px; padding: 72px 32px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 22px">
+<div style="position: absolute; left: -80px; bottom: -100px"><dc-import name="Chakra" size="{{ 340 }}" color="#FFFFFF" opacity="{{ 0.14 }}" tilt="{{ 40 }}" hint-size="340px,340px"></dc-import></div>
+<h2 style="position: relative; color: #FFFFFF; max-width: 760px">Serving families in Mississauga for over 24 years</h2>
+<a href="Contact.dc.html" style="position: relative; display: inline-flex; align-items: center; gap: 12px; min-height: 52px; padding: 6px 7px 6px 22px; border-radius: 999px; background: #FFFFFF; color: #181E24; font-weight: 600; text-decoration: none">Get in touch<span style="width: 36px; height: 36px; border-radius: 50%; background: #D63F0B; color: #FFFFFF; display: grid; place-items: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,540px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3500}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { fund: 0, freq: 0, amount: 2 };
+  }
+  renderVals() {
+    const s = this.state;
+    const funds = [
+      { name: 'Building Fund', line: 'The Mandir Expansion Project' },
+      { name: 'General Fund', line: 'Worship, festivals and programs' },
+      { name: 'Jalaram Bapa Bhojan', line: 'Sponsor the satsang bhojan' }
+    ];
+    const amts = ['$11', '$21', '$51', '$101', 'Custom'];
+    return {
+      funds: funds.map((f, i) => ({ ...f, on: s.fund === i ? 'true' : 'false', border: s.fund === i ? '#D63F0B' : '#EBDCD2', bg: s.fund === i ? '#FFF1EA' : '#FFFFFF', pick: () => this.setState({ fund: i }) })),
+      freqs: ['One-time', 'Monthly'].map((name, i) => ({ name, on: s.freq === i ? 'true' : 'false', bg: s.freq === i ? '#14302B' : 'transparent', fg: s.freq === i ? '#FFFFFF' : '#181E24', pick: () => this.setState({ freq: i }) })),
+      amounts: amts.map((label, i) => ({ label, on: s.amount === i ? 'true' : 'false', bg: s.amount === i ? '#D63F0B' : '#F5F5F6', fg: s.amount === i ? '#FFFFFF' : '#181E24', pick: () => this.setState({ amount: i }) })),
+      amountText: (s.amount === 4 ? 'Enter an amount' : amts[s.amount].replace('$', '') + '.00') + (s.freq === 1 && s.amount !== 4 ? ' every month' : '')
+    };
+  }
+}
+</script>
+</body>
+</html>

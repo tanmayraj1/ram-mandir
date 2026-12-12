@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Donation portal</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Merriweather:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFF8F4;color:#2B3138;font:16px/1.6 'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box}a{color:#C2410C}a:hover{color:#9A3412}
+h1,h2,h3{font-family:Merriweather,Georgia,serif;font-weight:400;margin:0;color:#181E24;line-height:1.25}p{margin:0}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:6px 7px 6px 22px;border-radius:999px;background:#D63F0B;color:#fff;font:600 15px 'DM Sans',sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#B8350A;color:#fff}
+.ar{width:34px;height:34px;border-radius:50%;background:#fff;color:#D63F0B;display:grid;place-items:center;flex:none}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;border:1px solid #F1E2D9;border-radius:20px;background:#fff;font-size:15px}
+.t th,.t td{padding:14px 18px;text-align:left;border-bottom:1px solid #F3E7E0}
+.t thead th{background:#FFF1EA;font-size:13px;font-weight:600;color:#3A4048}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
+.spin{animation:spin 60s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="width: 100%; overflow: hidden">
+<dc-import name="Header" active="None" hint-size="100%,136px"></dc-import>
+
+<section style="position: relative; overflow: hidden; background: #14302B; padding: 56px 0 64px">
+<div style="position: absolute; right: -60px; top: -80px"><dc-import name="Chakra" size="{{ 340 }}" color="#E0A526" opacity="{{ 0.16 }}" tilt="{{ 40 }}" hint-size="340px,340px"></dc-import></div>
+<div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 0 24px 0 220px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<div><div style="font-size: 14px; color: #CFDAD6">Donation portal · Sample data</div><h1 style="font-size: 38px; color: #FFFFFF">Namaste, [Member name]</h1></div>
+<a class="btn" href="https://www.kind-path.org/give/mississauga-s-ram-mandir">Give again<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a>
+</div>
+</section>
+
+<div style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 100px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<nav aria-label="Donation portal" style="flex: 1 1 220px; background: #FFFFFF; border: 1px solid #F1E2D9; border-radius: 24px; padding: 14px; display: flex; flex-direction: column; gap: 4px">
+<a href="#receipts" style="min-height: 46px; display: flex; align-items: center; padding: 0 16px; border-radius: 14px; background: #D63F0B; color: #FFFFFF; text-decoration: none; font-weight: 600">Tax receipts</a>
+<a href="#history" style="min-height: 46px; display: flex; align-items: center; padding: 0 16px; border-radius: 14px; color: #181E24; text-decoration: none">Giving history</a>
+<a href="#pledges" style="min-height: 46px; display: flex; align-items: center; padding: 0 16px; border-radius: 14px; color: #181E24; text-decoration: none">Pledges and monthly giving</a>
+<a href="#profile" style="min-height: 46px; display: flex; align-items: center; padding: 0 16px; border-radius: 14px; color: #181E24; text-decoration: none">Receipt name and address</a>
+<a href="ClassPortal.dc.html" style="min-height: 46px; display: flex; align-items: center; padding: 0 16px; border-radius: 14px; color: #181E24; text-decoration: none">Switch to classes portal</a>
+<a href="Login.dc.html" style="min-height: 46px; display: flex; align-items: center; padding: 0 16px; border-radius: 14px; color: #5B626A; text-decoration: none">Sign out</a>
+</nav>
+
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 32px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px">
+<div style="background: #FFFFFF; border: 1px solid #F1E2D9; border-radius: 22px; padding: 20px"><div style="font-size: 13px; color: #5B626A">Given in 2026</div><div style="font-family: Merriweather, Georgia, serif; font-size: 30px; color: #181E24">$1,284.00</div></div>
+<div style="background: #FFFFFF; border: 1px solid #F1E2D9; border-radius: 22px; padding: 20px"><div style="font-size: 13px; color: #5B626A">Receipts available</div><div style="font-family: Merriweather, Georgia, serif; font-size: 30px; color: #181E24">3</div></div>
+<div style="background: #FFFFFF; border: 1px solid #F1E2D9; border-radius: 22px; padding: 20px"><div style="font-size: 13px; color: #5B626A">Monthly giving</div><div style="font-family: Merriweather, Georgia, serif; font-size: 30px; color: #181E24">$51 / mo</div></div>
+<div style="background: #D63F0B; border-radius: 22px; padding: 20px; color: #FFFFFF"><div style="font-size: 13px">Expansion pledge</div><div style="font-family: Merriweather, Georgia, serif; font-size: 30px">60% paid</div></div>
+</div>
+
+<section id="receipts" style="display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px"><h2 style="font-size: 28px">Official tax receipts</h2><span style="font-size: 14px; color: #5B626A">Issued by Mississauga's Ram Mandir through KindPath</span></div>
+<div style="overflow-x: auto">
+<table class="t">
+<thead><tr><th scope="col" style="width: 22%">Receipt no.</th><th scope="col" style="width: 18%">Tax year</th><th scope="col" style="width: 20%">Eligible amount</th><th scope="col" style="width: 20%">Issued</th><th scope="col" style="width: 20%; text-align: right">Download</th></tr></thead>
+<tbody>
+<tr><th scope="row" style="font-weight: 600">MRM-2026-0412</th><td>2026</td><td>$1,284.00</td><td>[Year-end date]</td><td style="text-align: right"><a href="#receipts" style="font-weight: 600">PDF</a></td></tr>
+<tr><th scope="row" style="font-weight: 600">MRM-2025-0388</th><td>2025</td><td>$960.00</td><td>Feb 2026</td><td style="text-align: right"><a href="#receipts" style="font-weight: 600">PDF</a></td></tr>
+<tr><th scope="row" style="font-weight: 600">MRM-2024-0301</th><td>2024</td><td>$740.00</td><td>Feb 2025</td><td style="text-align: right"><a href="#receipts" style="font-weight: 600">PDF</a></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="history" style="display: flex; flex-direction: column; gap: 14px">
+<h2 style="font-size: 28px">Giving history</h2>
+<div style="overflow-x: auto">
+<table class="t">
+<thead><tr><th scope="col" style="width: 18%">Date</th><th scope="col" style="width: 34%">Fund</th><th scope="col" style="width: 16%">Amount</th><th scope="col" style="width: 16%">Method</th><th scope="col" style="width: 16%">Status</th></tr></thead>
+<tbody>
+<tr><td>Dec 1, 2026</td><td>General Fund (monthly)</td><td>$51.00</td><td>Card</td><td><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; background: #E7F0EE; color: #14302B; font-size: 13px; font-weight: 600">Receipted</span></td></tr>
+<tr><td>Nov 12, 2026</td><td>Building Fund (Expansion Project)</td><td>$500.00</td><td>Card</td><td><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; background: #E7F0EE; color: #14302B; font-size: 13px; font-weight: 600">Receipted</span></td></tr>
+<tr><td>Oct 20, 2026</td><td>Jalaram Bapa Bhojan Sponsorship</td><td>$101.00</td><td>Front office</td><td><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; background: #E7F0EE; color: #14302B; font-size: 13px; font-weight: 600">Receipted</span></td></tr>
+<tr><td>Oct 1, 2026</td><td>General Fund (monthly)</td><td>$51.00</td><td>Card</td><td><span style="display: inline-block; padding: 2px 10px; border-radius: 999px; background: #E7F0EE; color: #14302B; font-size: 13px; font-weight: 600">Receipted</span></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="pledges" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px">
+<div style="background: #FFFFFF; border: 1px solid #F1E2D9; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="font-size: 21px">Expansion Project pledge</h3>
+<div style="display: flex; justify-content: space-between; font-size: 14px; color: #5B626A"><span>Paid $1,500</span><span>Pledged $2,500</span></div>
+<div style="height: 8px; border-radius: 8px; background: #F3E7E0"><div style="width: 60%; height: 100%; border-radius: 8px; background: #D63F0B"></div></div>
+<p style="font-size: 14px; color: #5B626A">Next reminder: Jan 1, 2027 · $100</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #F1E2D9; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="font-size: 21px">Monthly giving</h3>
+<p style="color: #5B626A">$51 to the General Fund on the 1st of each month.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><button type="button" style="min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid #E2D3CA; background: #FFFFFF; font: 600 14px 'DM Sans', sans-serif; color: #181E24; cursor: pointer">Change amount</button><button type="button" style="min-height: 44px; padding: 0 18px; border-radius: 999px; border: 0; background: none; font: 600 14px 'DM Sans', sans-serif; color: #B8350A; cursor: pointer">Pause</button></div>
+</div>
+</section>
+
+<section id="profile" style="background: #FFFFFF; border: 1px solid #F1E2D9; border-radius: 24px; padding: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px">
+<div><h3 style="font-size: 21px">Name and address on receipts</h3><p style="color: #5B626A">[Member name] · [Street address], Mississauga, ON</p></div>
+<button type="button" style="min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid #E2D3CA; background: #FFFFFF; font: 600 14px 'DM Sans', sans-serif; color: #181E24; cursor: pointer">Edit details</button>
+</section>
+</div>
+</div>
+
+<dc-import name="Footer" hint-size="100%,540px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2250}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

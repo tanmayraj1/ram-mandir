@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pooja store</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Merriweather:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff;color:#2B3138;font:16px/1.6 'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box}a{color:#C2410C}a:hover{color:#9A3412}
+h1,h2,h3{font-family:Merriweather,Georgia,serif;font-weight:400;margin:0;color:#181E24;line-height:1.25}p{margin:0}
+.pr{display:flex;flex-direction:column;gap:10px;text-align:center;border:1px solid #F7ECE6;border-radius:24px;padding-bottom:20px;background:#fff}
+.pr h3{font-size:21px}.pr .p{font-weight:600;color:#181E24}
+.add{align-self:center;min-height:44px;padding:0 20px;border-radius:999px;border:0;background:#14302B;color:#fff;font:600 14px 'DM Sans',sans-serif;cursor:pointer}
+.spin{animation:spin 60s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+@supports (animation-timeline:view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 26%}}
+@keyframes rv{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="width: 100%; overflow: hidden">
+<dc-import name="Header" active="Services" hint-size="100%,136px"></dc-import>
+<dc-import name="PageHero" title="Pooja Store" crumb="Pooja Store" hint-size="100%,400px"></dc-import>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 90px; display: flex; flex-direction: column; gap: 28px">
+<div class="rv" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; background: #FFF1EA; border-radius: 24px; padding: 20px 24px">
+<p style="color: #181E24"><strong>Order online, pick up at the mandir.</strong> Everything is also available at the store counter during mandir hours.</p>
+<a href="#" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px; border-radius: 999px; background: #D63F0B; color: #FFFFFF; font-weight: 600; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2"></path></svg>Cart (0)</a>
+</div>
+<p style="font-size: 14px; color: #5B626A">[Product list and prices to be confirmed by the store. Product photos: drop in the store's own photos.]</p>
+<div class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 20px">
+<div class="pr"><div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #FFF1EA; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Product photo</div><h3>Puja samagri kit</h3><span class="p">[PRICE]</span><button type="button" class="add">Add to cart</button></div>
+<div class="pr"><div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #FFF1EA; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Product photo</div><h3>Brass diya</h3><span class="p">[PRICE]</span><button type="button" class="add">Add to cart</button></div>
+<div class="pr"><div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #FFF1EA; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Product photo</div><h3>Agarbatti</h3><span class="p">[PRICE]</span><button type="button" class="add">Add to cart</button></div>
+<div class="pr"><div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #FFF1EA; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Product photo</div><h3>Puja thali</h3><span class="p">[PRICE]</span><button type="button" class="add">Add to cart</button></div>
+<div class="pr"><div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #FFF1EA; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Product photo</div><h3>Murti</h3><span class="p">[PRICE]</span><button type="button" class="add">Add to cart</button></div>
+<div class="pr"><div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #FFF1EA; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Product photo</div><h3>Hanuman Chalisa book</h3><span class="p">[PRICE]</span><button type="button" class="add">Add to cart</button></div>
+<div class="pr"><div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #FFF1EA; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Product photo</div><h3>Kalash</h3><span class="p">[PRICE]</span><button type="button" class="add">Add to cart</button></div>
+<div class="pr"><div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #FFF1EA; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Product photo</div><h3>Rudraksha mala</h3><span class="p">[PRICE]</span><button type="button" class="add">Add to cart</button></div>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,540px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2400}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>About us</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Merriweather:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff;color:#2B3138;font:16px/1.6 'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box}em,i{font-style:normal}a{color:#C2410C}a:hover{color:#9A3412}
+h1,h2,h3{font-family:Merriweather,Georgia,serif;font-weight:400;margin:0;color:#181E24;line-height:1.25}
+h2{font-size:clamp(32px,3.4vw,46px)}p{margin:0}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:5px 14px 5px 5px;border-radius:999px;background:#FFF1EA;color:#181E24;font-size:14px;font-weight:500;width:max-content}
+.chip i{width:24px;height:24px;border-radius:50%;background:#D63F0B;display:grid;place-items:center}
+.tl{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;padding:24px 0;border-top:1px solid #F1E2D9}
+.tl b{font:400 28px Merriweather,serif;color:#B8350A}
+.person{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));border-radius:24px;overflow:hidden;background:#FFF1EA}
+.spin{animation:spin 60s linear infinite}.flick{animation:flick 1.6s ease-in-out infinite;transform-origin:50% 100%;transform-box:fill-box}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes flick{50%{transform:scale(.9,1.08) skewX(-4deg)}}
+@supports (animation-timeline:view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 26%}.sc{animation:spin linear both;animation-timeline:scroll(root)}}
+@keyframes rv{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="width: 100%; overflow: hidden">
+<dc-import name="Header" active="About" hint-size="100%,136px"></dc-import>
+<dc-import name="PageHero" title="About Us" crumb="About Us" hint-size="100%,400px"></dc-import>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 90px; display: flex; flex-direction: column; gap: 32px">
+<span class="chip rv"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2c2 4 5 6 5 10a5 5 0 0 1-10 0c0-4 3-6 5-10z"></path></svg></i>Our mandir</span>
+<h2 class="rv" style="max-width: 900px">One of Canada's premier Hindu temples, built by and for its community</h2>
+<div class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<div data-picture-slot style="aspect-ratio: 4 / 3; border-radius: 28px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Mandir exterior photo</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<a href="LiveDarshan.dc.html" aria-label="Watch the mandir video" style="border-radius: 24px; background: #D63F0B; display: grid; place-items: center; min-height: 140px"><span style="width: 60px; height: 60px; border-radius: 50%; background: #FFFFFF; display: grid; place-items: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="#D63F0B" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></a>
+<div style="border-radius: 24px; background: #FFF1EA; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 140px; text-align: center"><span style="font-family: Merriweather, Georgia, serif; font-size: 18px; color: #181E24">Serving for</span><span style="font-family: Merriweather, Georgia, serif; font-size: 40px; color: #181E24">24+ years</span></div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 22px">
+<div><h3 style="font-size: 24px; margin-bottom: 8px">Who we are</h3><p style="color: #5B626A">Mississauga's Ram Mandir is a federally registered charitable organization. Our worshippers come from India, Fiji, Mauritius, South Africa, Guyana and Trinidad, and the mandir is a spiritual and cultural home for all of them.</p></div>
+<div><h3 style="font-size: 24px; margin-bottom: 8px">What we do</h3><p style="color: #5B626A">Daily worship, a summer camp, a School of Arts with vocal, tabla, flute, dance and Hindi classes, weekly Baala Vihar, a Youth Group, a weekly seniors program with meals delivered, and monthly Sunderkand, Satya Narayan Pooja and Jalaram Bapa Satsangs.</p></div>
+<a href="tel:9056968886" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #181E24; padding-top: 18px; border-top: 1px solid #F1E2D9"><span style="width: 48px; height: 48px; border-radius: 50%; background: #FFF1EA; display: grid; place-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D63F0B" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"></path></svg></span><span><span style="display: block; font-size: 13px; color: #5B626A">Call the mandir</span><span style="font-weight: 600">905-696-8886</span></span></a>
+<div data-picture-slot style="aspect-ratio: 16 / 9; border-radius: 28px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Festival crowd photo</div>
+</div>
+</div>
+</section>
+
+<section style="position: relative; overflow: hidden; background: #FFF8F4; padding: 90px 0">
+<div style="position: absolute; right: -140px; top: 40px"><dc-import name="Chakra" size="{{ 440 }}" color="#D63F0B" opacity="{{ 0.07 }}" scroll="{{ true }}" hint-size="440px,440px"></dc-import></div>
+<div style="position: relative; max-width: 900px; margin: 0 auto; padding: 0 24px">
+<h2 class="rv" style="margin-bottom: 24px">Our journey</h2>
+<div class="tl rv"><b>Then</b><div><h3 style="font-size: 21px">A unit on Timberlea Boulevard</h3><p style="color: #5B626A">The mandir began in a unit complex on Timberlea Boulevard in Mississauga.</p></div></div>
+<div class="tl rv"><b>[2000]</b><div><h3 style="font-size: 21px">A home at 270 Export Boulevard</h3><p style="color: #5B626A">The move to the current building was completed in July [2000 or 2001: to confirm].</p></div></div>
+<div class="tl rv"><b>Today</b><div><h3 style="font-size: 21px">Worship, learning and seva</h3><p style="color: #5B626A">Daily aartis, seven major festivals, a School of Arts, youth and seniors programs, a banquet hall and a pooja store.</p></div></div>
+<div class="tl rv"><b>Next</b><div><h3 style="font-size: 21px">The Mandir Expansion Project</h3><p style="color: #5B626A">More space for a growing community. <a href="CampaignDetails.dc.html">See the project</a>.</p></div></div>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 90px 24px 100px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<span class="chip rv"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2c2 4 5 6 5 10a5 5 0 0 1-10 0c0-4 3-6 5-10z"></path></svg></i>Leadership</span>
+<h2 class="rv">Our pandits and leadership</h2>
+<p class="rv" style="color: #5B626A">The people who lead worship, teach and guide the mandir.</p>
+<dc-import name="Diya" size="{{ 140 }}" hint-size="140px,140px"></dc-import>
+</div>
+<div class="rv" style="display: flex; flex-direction: column; gap: 16px">
+<div class="person"><div data-picture-slot style="min-height: 180px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Pt. Sharma photo</div><div style="padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: 22px">Pt. Roopnauth Sharma</h3><span style="font-size: 14px; color: #B8350A; font-weight: 600">Founder and Spiritual Leader</span><p style="font-size: 15px; color: #5B626A">Provides spiritual care, guidance and counselling through the Social, Spiritual and Economical Care program.</p></div></div>
+<div class="person" style="background: #14302B"><div data-picture-slot style="min-height: 180px; background: #2A4A43; color: #E7ECEA; display: grid; place-items: center; font-weight: 600">Photo</div><div style="padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: 22px; color: #FFFFFF">[Name]</h3><span style="font-size: 14px; color: #FDBA74; font-weight: 600">[Role, e.g. Head Pandit]</span><p style="font-size: 15px; color: #D9E2DF">[Short bio]</p></div></div>
+<div class="person"><div data-picture-slot style="min-height: 180px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Photo</div><div style="padding: 22px; display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: 22px">[Name]</h3><span style="font-size: 14px; color: #B8350A; font-weight: 600">[Role, e.g. President]</span><p style="font-size: 15px; color: #5B626A">[Short bio]</p></div></div>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,540px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

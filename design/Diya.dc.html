@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>3D brass diya</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div aria-hidden="true" style="width: {{px}}; height: {{px}}; perspective: 700px; pointer-events: none">
+<svg viewBox="0 0 160 160" style="width: 100%; height: 100%; transform: rotateX(14deg); overflow: visible">
+<defs>
+<radialGradient id="dyGlow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FDBA74" stop-opacity="0.55"></stop><stop offset="1" stop-color="#FDBA74" stop-opacity="0"></stop></radialGradient>
+<linearGradient id="dyBrass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2C14E"></stop><stop offset="0.55" stop-color="#C98A1B"></stop><stop offset="1" stop-color="#8A5A0E"></stop></linearGradient>
+</defs>
+<circle cx="80" cy="58" r="44" fill="url(#dyGlow)"></circle>
+<ellipse cx="80" cy="140" rx="34" ry="6" fill="#000000" opacity="0.12"></ellipse>
+<path d="M62 128h36l-6 10H68z" fill="#8A5A0E"></path>
+<path d="M70 112h20v16H70z" fill="url(#dyBrass)"></path>
+<path d="M28 92c0 14 22 24 52 24s52-10 52-24c-8 4-26 7-52 7s-44-3-52-7z" fill="url(#dyBrass)"></path>
+<path d="M28 92c8 4 26 7 52 7s44-3 52-7c-6-4-16-6-24-6l18-14c-8-2-22 6-30 10H52c-10 0-18 4-24 10z" fill="#E7B03E"></path>
+<ellipse cx="80" cy="91" rx="40" ry="7" fill="#7A4A08" opacity="0.55"></ellipse>
+<path d="M118 84c4-2 8-2 10 0" stroke="#3B2405" stroke-width="2.5" stroke-linecap="round" fill="none"></path>
+<g class="flick">
+<path d="M126 82c-10-8-12-22-2-40c4 14 14 22 10 34c-1 4-4 6-8 6z" fill="#F97316"></path>
+<path d="M126 80c-5-5-6-13-1-22c3 8 8 12 5 18c-1 3-2 4-4 4z" fill="#FDE047"></path>
+</g>
+</svg>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"size":{"editor":"int","default":160,"min":40,"max":600,"unit":"px"},"$preview":{"width":240,"height":240}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { px: (this.props.size ?? 160) + 'px' };
+  }
+}
+</script>
+</body>
+</html>

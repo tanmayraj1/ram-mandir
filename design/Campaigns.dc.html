@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Campaigns</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Merriweather:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff;color:#2B3138;font:16px/1.6 'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box}a{color:#C2410C}a:hover{color:#9A3412}
+h1,h2,h3{font-family:Merriweather,Georgia,serif;font-weight:400;margin:0;color:#181E24;line-height:1.25}p{margin:0}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:6px 7px 6px 22px;border-radius:999px;background:#D63F0B;color:#fff;font:600 15px 'DM Sans',sans-serif;text-decoration:none;border:0;cursor:pointer;width:max-content}
+.btn:hover{background:#B8350A;color:#fff}
+.ar{width:34px;height:34px;border-radius:50%;background:#fff;color:#D63F0B;display:grid;place-items:center;flex:none}
+.cp{border:1px solid #F1E2D9;border-radius:28px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
+.cp.dk{background:#14302B;border-color:#14302B}.cp.dk h3{color:#fff}.cp.dk .d{color:#D9E2DF}
+.bar{position:relative;height:6px;border-radius:6px;background:#181E24}.bar b{display:block;height:100%;border-radius:6px;background:#D63F0B}
+.bar span{position:absolute;top:-30px;transform:translateX(-50%);background:#181E24;color:#fff;font-size:12px;padding:2px 8px;border-radius:6px}
+.cp.dk .bar{background:#fff}.cp.dk .bar b{background:#FF7A3D}.cp.dk .bar span{background:#fff;color:#181E24}
+.spin{animation:spin 60s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+@supports (animation-timeline:view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 26%}}
+@keyframes rv{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="width: 100%; overflow: hidden">
+<dc-import name="Header" active="Campaigns" hint-size="100%,136px"></dc-import>
+<dc-import name="PageHero" title="Campaigns" crumb="Campaigns" hint-size="100%,400px"></dc-import>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 90px">
+<div class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 24px">
+<article class="cp"><div data-picture-slot style="aspect-ratio: 16 / 9; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Expansion project render</div><div style="padding: 26px; display: flex; flex-direction: column; gap: 14px"><div style="font-size: 14px; font-weight: 600; margin-top: 8px">Building Fund</div><div class="bar"><b style="width: 62%"></b><span style="left: 62%">[%]</span></div><div style="display: flex; justify-content: space-between; font-size: 14px; color: #5B626A"><span>Raised: [AMOUNT]</span><span>Goal: <span style="color: #B8350A">[AMOUNT]</span></span></div><h3 style="font-size: 25px">Mandir Expansion Project</h3><p class="d" style="color: #5B626A">Help the mandir grow so more families can worship, learn and celebrate together.</p><a class="btn" href="CampaignDetails.dc.html">Donate Now<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a></div></article>
+<article class="cp dk"><div data-picture-slot style="aspect-ratio: 16 / 9; background: #2A4A43; color: #E7ECEA; display: grid; place-items: center; font-weight: 600">Bhojan seva photo</div><div style="padding: 26px; display: flex; flex-direction: column; gap: 14px"><div style="font-size: 14px; font-weight: 600; margin-top: 8px; color: #FDBA74">Jalaram Bapa Bhojan</div><div class="bar"><b style="width: 45%"></b><span style="left: 45%">[%]</span></div><div style="display: flex; justify-content: space-between; font-size: 14px; color: #CFDAD6"><span>Raised: [AMOUNT]</span><span>Goal: [AMOUNT]</span></div><h3 style="font-size: 25px">Jalaram Bapa Bhojan Sponsorship</h3><p class="d">Sponsor the bhojan served to devotees at the monthly Jalaram Bapa Satsang.</p><a class="btn" href="CampaignDetails.dc.html">Sponsor a Bhojan<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a></div></article>
+<article class="cp"><div data-picture-slot style="aspect-ratio: 16 / 9; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Shoebox Raiser 2026 poster</div><div style="padding: 26px; display: flex; flex-direction: column; gap: 14px"><div style="font-size: 14px; font-weight: 600; margin-top: 8px">Community seva</div><div class="bar"><b style="width: 30%"></b><span style="left: 30%">[%]</span></div><div style="display: flex; justify-content: space-between; font-size: 14px; color: #5B626A"><span>Raised: [AMOUNT]</span><span>Goal: <span style="color: #B8350A">[AMOUNT]</span></span></div><h3 style="font-size: 25px">Shoebox Raiser 2026</h3><p class="d" style="color: #5B626A">[Campaign summary from the Shoebox Raiser 2026 poster.]</p><a class="btn" href="CampaignDetails.dc.html">Donate Now<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a></div></article>
+<article class="cp"><div data-picture-slot style="aspect-ratio: 16 / 9; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Preeti Bhoj photo</div><div style="padding: 26px; display: flex; flex-direction: column; gap: 14px"><div style="font-size: 14px; font-weight: 600; margin-top: 8px">Sponsor a day</div><div class="bar"><b style="width: 55%"></b><span style="left: 55%">[x] of 365 days</span></div><div style="display: flex; justify-content: space-between; font-size: 14px; color: #5B626A"><span>Days sponsored: [COUNT]</span><span>Open dates: <span style="color: #B8350A">[COUNT]</span></span></div><h3 style="font-size: 25px">Sponsor an Aarti or Preeti Bhoj</h3><p class="d" style="color: #5B626A">Mark a birthday, anniversary or memorial by sponsoring a day's aarti or the Preeti Bhoj that follows.</p><a class="btn" href="Services.dc.html">Choose a date<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a></div></article>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px 100px">
+<div style="position: relative; overflow: hidden; background: #14302B; border-radius: 32px; padding: 56px 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px">
+<div style="position: absolute; right: 20%; top: -120px"><dc-import name="Chakra" size="{{ 360 }}" color="#E0A526" opacity="{{ 0.18 }}" tilt="{{ 55 }}" hint-size="360px,360px"></dc-import></div>
+<div style="position: relative; max-width: 620px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="font-size: clamp(28px, 3vw, 40px); color: #FFFFFF">Raise funds with your family and friends</h2>
+<p style="color: #D9E2DF">Create your own page for a birthday, anniversary or walkathon. Share it on WhatsApp, and every gift goes to the campaign you choose, with receipts for each donor.</p>
+</div>
+<a class="btn" href="Login.dc.html" style="position: relative">Start a fundraiser<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,540px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

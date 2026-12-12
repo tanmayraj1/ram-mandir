@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Home</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Merriweather:wght@400;700&amp;family=Tiro+Devanagari+Hindi&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff;color:#2B3138;font:16px/1.6 'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box}em,i{font-style:normal}a{color:#C2410C}a:hover{color:#9A3412}
+h1,h2,h3,h4{font-family:Merriweather,Georgia,serif;font-weight:400;margin:0;color:#181E24;line-height:1.25}
+h2{font-size:clamp(32px,3.4vw,46px)}h3{font-size:22px}p{margin:0}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:6px 7px 6px 22px;border-radius:999px;background:#D63F0B;color:#fff;font:600 15px 'DM Sans',sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#B8350A;color:#fff}.btn.alt{background:#fff;color:#181E24;box-shadow:inset 0 0 0 1px #EBCFC0}.btn.dk{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
+.ar{width:34px;height:34px;border-radius:50%;background:#fff;color:#D63F0B;display:grid;place-items:center;flex:none}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:5px 14px 5px 5px;border-radius:999px;background:#FFF1EA;color:#181E24;font-size:14px;font-weight:500;width:max-content}
+.chip i{width:24px;height:24px;border-radius:50%;background:#D63F0B;display:grid;place-items:center}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 24px}
+.faq details{background:#FFF1EA;border-radius:20px;padding:0 22px}.faq details[open]{background:#D63F0B;color:#fff;padding-bottom:18px}.faq details[open] summary{color:#fff}
+.faq summary{cursor:pointer;min-height:60px;display:flex;align-items:center;font-family:Merriweather,serif;font-size:17px;color:#181E24}
+.spin{animation:spin 60s linear infinite}.flick{animation:flick 1.6s ease-in-out infinite;transform-origin:50% 100%;transform-box:fill-box}.mq{animation:mq 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes flick{50%{transform:scale(.9,1.08) skewX(-4deg)}}@keyframes mq{to{transform:translateX(-50%)}}
+@supports (animation-timeline:view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 26%}.sc{animation:spin linear both;animation-timeline:scroll(root)}}
+@keyframes rv{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="width: 100%; overflow: hidden">
+<dc-import name="Header" active="Home" hint-size="100%,136px"></dc-import>
+
+<section style="position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 560px), 1fr)); min-height: 720px; background: #14302B">
+<div style="position: relative; overflow: hidden; padding: 110px 56px 150px max(24px, calc(50vw - 600px)); display: flex; flex-direction: column; justify-content: center; gap: 22px">
+<div style="position: absolute; left: -160px; bottom: -120px">
+<dc-import name="Chakra" size="{{ 560 }}" color="#E0A526" opacity="{{ 0.14 }}" tilt="{{ 55 }}" speed="{{ 70 }}" hint-size="560px,560px"></dc-import>
+</div>
+<span class="chip rv" style="position: relative; background: #1F453E; color: #FFFFFF"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2c2 4 5 6 5 10a5 5 0 0 1-10 0c0-4 3-6 5-10z"></path></svg></i>Welcome to Mississauga's Ram Mandir</span>
+<div lang="hi" style="position: relative; font-family: 'Tiro Devanagari Hindi', serif; font-size: 26px; color: #E0A526; letter-spacing: 0.04em">ॐ श्री राम जय राम</div>
+<h1 style="position: relative; margin: 0; font-size: clamp(40px, 4.4vw, 62px); line-height: 1.12; color: #FFFFFF">A home for worship, learning and seva in Mississauga</h1>
+<p style="position: relative; max-width: 520px; font-size: 18px; color: #D9E2DF">One of Canada's premier Hindu temples, serving families from India, Fiji, Mauritius, South Africa, Guyana and Trinidad for over 24 years.</p>
+<div style="position: relative; display: flex; flex-wrap: wrap; gap: 14px">
+<a class="btn" href="Donate.dc.html">Donate Now<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a>
+<a class="btn dk" href="LiveDarshan.dc.html" style="padding-right: 22px"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"></path></svg>Watch Live Aarti</a>
+</div>
+<a href="Timings.dc.html" style="position: relative; margin-top: 10px; display: flex; align-items: center; gap: 14px; width: max-content; max-width: 100%; padding: 12px 22px 12px 12px; border-radius: 20px; background: #FFFFFF; text-decoration: none; color: #181E24">
+<div style="width: 64px; height: 64px; border-radius: 16px; background: #FFF1EA; display: grid; place-items: center"><dc-import name="Diya" size="{{ 56 }}" hint-size="56px,56px"></dc-import></div>
+<div><div style="font-size: 13px; color: #5B626A">Next aarti today</div><div style="font-family: Merriweather, Georgia, serif; font-size: 19px">Evening Aarti · 8:00 PM</div></div>
+</a>
+</div>
+<div style="position: relative; min-height: 560px">
+<div data-picture-slot style="position: absolute; inset: 0; background: #E9D7CB; color: #6B4A36; display: grid; place-items: center; font-size: 15px; font-weight: 600">Mandir video or exterior photo</div>
+<a href="LiveDarshan.dc.html" aria-label="Play the mandir video" style="position: absolute; left: 50%; top: 46%; transform: translate(-50%, -50%); width: 96px; height: 96px; border-radius: 50%; background: #D63F0B; display: grid; place-items: center; box-shadow: 0 0 0 14px rgba(214, 63, 11, 0.25)"><svg width="30" height="30" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></a>
+<div style="position: absolute; right: 32px; bottom: 120px; max-width: 280px; background: #FFFFFF; border-radius: 20px; padding: 18px 20px; display: flex; gap: 12px; align-items: center">
+<span style="width: 12px; height: 12px; flex: none; border-radius: 50%; background: #DC2626; box-shadow: 0 0 0 6px #FEE2E2"></span>
+<div><div style="font-family: Merriweather, Georgia, serif; font-size: 17px; color: #181E24">Live darshan every day</div><div style="font-size: 14px; color: #5B626A">Streamed on our YouTube channel</div></div>
+</div>
+</div>
+<svg aria-hidden="true" viewBox="0 0 1440 80" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: -1px; width: 100%; height: 80px"><path d="M0 80V46C240 6 480 6 720 40s480 40 720 6v34z" fill="#FFFFFF"></path></svg>
+</section>
+
+<section class="wrap rv" style="padding-top: 48px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; background: #FFF1EA; border-radius: 28px; padding: 28px">
+<div style="background: #FFFFFF; border-radius: 20px; padding: 20px 22px"><div style="font-size: 13px; color: #5B626A">Morning Aarti</div><div style="font-family: Merriweather, Georgia, serif; font-size: 26px; color: #181E24">8:00 AM</div><div style="font-size: 14px; color: #5B626A">Monday to Saturday</div></div>
+<div style="background: #FFFFFF; border-radius: 20px; padding: 20px 22px"><div style="font-size: 13px; color: #5B626A">Afternoon Aarti</div><div style="font-family: Merriweather, Georgia, serif; font-size: 26px; color: #181E24">12:00 PM</div><div style="font-size: 14px; color: #5B626A">Sunday to Friday</div></div>
+<div style="background: #FFFFFF; border-radius: 20px; padding: 20px 22px"><div style="font-size: 13px; color: #5B626A">Evening Aarti</div><div style="font-family: Merriweather, Georgia, serif; font-size: 26px; color: #181E24">8:00 PM</div><div style="font-size: 14px; color: #5B626A">Preeti Bhoj follows on Sun, Mon, Tue, Fri</div></div>
+<div style="background: #14302B; border-radius: 20px; padding: 20px 22px; color: #FFFFFF; display: flex; flex-direction: column; gap: 6px"><div style="font-size: 13px; color: #CFDAD6">Weekly special pujas</div><div style="font-size: 15px">Mon Shiv Poojan · Tue Hanuman Poojan · Fri Devi Poojan</div><a href="Timings.dc.html" style="color: #FDBA74; font-weight: 600; font-size: 14px">Full weekly schedule</a></div>
+</div>
+</section>
+
+<section style="padding: 110px 0 60px">
+<div class="wrap" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px">
+<span class="chip rv"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2c2 4 5 6 5 10a5 5 0 0 1-10 0c0-4 3-6 5-10z"></path></svg></i>Our services</span>
+<h2 class="rv" style="max-width: 720px">Helping and serving our community together</h2>
+<p class="rv" style="max-width: 640px; color: #5B626A">Daily worship, sanskars, celebrations and care, offered by the mandir and its volunteers for every family.</p>
+</div>
+<div class="wrap rv" style="margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 18px">
+<a href="Timings.dc.html" style="text-decoration: none; color: #181E24; background: #FFF1EA; border-radius: 999px 999px 24px 24px; padding: 44px 18px 28px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><span style="width: 72px; height: 72px; border-radius: 50%; background: #FFFFFF; display: grid; place-items: center"><svg width="32" height="32" viewBox="0 0 24 24" fill="#D63F0B" aria-hidden="true"><path d="M12 3c1.5 3 3.5 4.5 3.5 7a3.5 3.5 0 0 1-7 0c0-2.5 2-4 3.5-7zM3 15h18c-1 3-4.5 5-9 5s-8-2-9-5z"></path></svg></span><h3 style="font-size: 19px">Daily Puja and Aarti</h3><span style="font-size: 14px; color: #5B626A">Three aartis daily and weekly special pujas</span></a>
+<a href="Services.dc.html" style="text-decoration: none; color: #FFFFFF; background: #D63F0B; border-radius: 999px 999px 24px 24px; padding: 44px 18px 28px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><span style="width: 72px; height: 72px; border-radius: 50%; background: #FFFFFF; display: grid; place-items: center"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#D63F0B" stroke-width="1.8" aria-hidden="true"><path d="M8 21h8M9 21c0-3-3-4-3-8h12c0 4-3 5-3 8M6 13c0-4 2.5-7 6-7s6 3 6 7M12 6V3M9 4l3 2 3-2"></path></svg></span><h3 style="font-size: 19px; color: #FFFFFF">Pujas and Sanskars</h3><span style="font-size: 14px; color: #FFF1EA">Home pujas, weddings, naming and more</span></a>
+<a href="Facilities.dc.html" style="text-decoration: none; color: #181E24; background: #FFF1EA; border-radius: 999px 999px 24px 24px; padding: 44px 18px 28px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><span style="width: 72px; height: 72px; border-radius: 50%; background: #FFFFFF; display: grid; place-items: center"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#D63F0B" stroke-width="1.8" aria-hidden="true"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-6h6v6"></path></svg></span><h3 style="font-size: 19px">Banquet Hall</h3><span style="font-size: 14px; color: #5B626A">Weddings and social events with mandap</span></a>
+<a href="Store.dc.html" style="text-decoration: none; color: #181E24; background: #FFF1EA; border-radius: 999px 999px 24px 24px; padding: 44px 18px 28px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><span style="width: 72px; height: 72px; border-radius: 50%; background: #FFFFFF; display: grid; place-items: center"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#D63F0B" stroke-width="1.8" aria-hidden="true"><path d="M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2"></path></svg></span><h3 style="font-size: 19px">Pooja Store</h3><span style="font-size: 14px; color: #5B626A">Samagri, diyas and murtis at the mandir</span></a>
+<a href="Courses.dc.html" style="text-decoration: none; color: #181E24; background: #FFF1EA; border-radius: 999px 999px 24px 24px; padding: 44px 18px 28px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><span style="width: 72px; height: 72px; border-radius: 50%; background: #FFFFFF; display: grid; place-items: center"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#D63F0B" stroke-width="1.8" aria-hidden="true"><ellipse cx="9" cy="8" rx="5" ry="2"></ellipse><path d="M4 8v8c0 1.1 2.2 2 5 2s5-.9 5-2V8"></path><ellipse cx="18" cy="12" rx="3" ry="1.4"></ellipse><path d="M15 12v6c0 .8 1.3 1.4 3 1.4s3-.6 3-1.4v-6"></path></svg></span><h3 style="font-size: 19px">Cultural Classes</h3><span style="font-size: 14px; color: #5B626A">Hindi, music, tabla, flute and Kathak</span></a>
+<a href="Programs.dc.html" style="text-decoration: none; color: #181E24; background: #FFF1EA; border-radius: 999px 999px 24px 24px; padding: 44px 18px 28px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><span style="width: 72px; height: 72px; border-radius: 50%; background: #FFFFFF; display: grid; place-items: center"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#D63F0B" stroke-width="1.8" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"></path></svg></span><h3 style="font-size: 19px">Care and Counselling</h3><span style="font-size: 14px; color: #5B626A">Spiritual guidance with Pt. Roopnauth Sharma</span></a>
+</div>
+</section>
+
+<section class="wrap" style="padding: 60px 24px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 56px; align-items: center">
+<div class="rv" style="position: relative; min-height: 520px">
+<div data-picture-slot style="position: absolute; left: 0; top: 0; width: 78%; height: 440px; border-radius: 28px; background: #E9D7CB; color: #6B4A36; display: grid; place-items: center; font-size: 15px; font-weight: 600">Mandir exterior photo</div>
+<div style="position: absolute; right: 0; bottom: 0; width: 230px; border-radius: 24px; background: #D63F0B; color: #FFFFFF; padding: 22px; display: flex; flex-direction: column; gap: 4px">
+<dc-import name="Diya" size="{{ 72 }}" hint-size="72px,72px"></dc-import>
+<div style="font-family: Merriweather, Georgia, serif; font-size: 40px; line-height: 1.1">24+</div><div style="font-size: 15px">years of seva in Mississauga</div>
+</div>
+</div>
+<div class="rv" style="display: flex; flex-direction: column; gap: 18px">
+<span class="chip"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2c2 4 5 6 5 10a5 5 0 0 1-10 0c0-4 3-6 5-10z"></path></svg></i>Our story</span>
+<h2>From a unit on Timberlea Boulevard to one of Canada's premier Hindu temples</h2>
+<p style="color: #5B626A">Founded by Pt. Roopnauth Sharma, our Founder and Spiritual Leader, the mandir began in a unit complex on Timberlea Boulevard before moving to its current home at 270 Export Boulevard. Today it is a federally registered charity celebrating Maha Shivratri, Holi, Hanuman Jayanti, Navratri, Ram Navami, Krishna Janmashtami and Diwali.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; color: #181E24">
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 8px; height: 8px; border-radius: 50%; background: #D63F0B"></span>Daily worship and aarti</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 8px; height: 8px; border-radius: 50%; background: #D63F0B"></span>Weekly Baala Vihar classes</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 8px; height: 8px; border-radius: 50%; background: #D63F0B"></span>School of Arts and summer camp</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 8px; height: 8px; border-radius: 50%; background: #D63F0B"></span>Youth Group and seniors program</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 8px; height: 8px; border-radius: 50%; background: #D63F0B"></span>Monthly Sunderkand and Satya Narayan Pooja</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 8px; height: 8px; border-radius: 50%; background: #D63F0B"></span>Monthly Jalaram Bapa Satsang</li>
+</ul>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-top: 6px">
+<a class="btn" href="About.dc.html">Read our story<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a>
+<a href="tel:9056968886" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #181E24"><span style="width: 48px; height: 48px; border-radius: 50%; background: #FFF1EA; display: grid; place-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D63F0B" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"></path></svg></span><span><span style="display: block; font-size: 13px; color: #5B626A">Call the mandir</span><span style="font-weight: 600">905-696-8886</span></span></a>
+</div>
+</div>
+</section>
+
+<section class="wrap rv" style="padding: 40px 24px 100px">
+<div style="height: 1px; background: #EFE2DA; position: relative; margin-bottom: 48px"><span style="position: absolute; left: 0; top: -1px; width: 180px; height: 3px; background: #D63F0B"></span></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px"><span style="width: 64px; height: 64px; border-radius: 50%; background: #D63F0B; display: grid; place-items: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" aria-hidden="true"><path d="M3 21h18M5 21V10l7-6 7 6v11"></path></svg></span><div style="font-family: Merriweather, Georgia, serif; font-size: 40px; color: #181E24">24+</div><div style="color: #5B626A">Years serving the community</div></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><span style="width: 64px; height: 64px; border-radius: 50%; background: #FFF1EA; display: grid; place-items: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="#D63F0B" aria-hidden="true"><path d="M12 3c1.5 3 3.5 4.5 3.5 7a3.5 3.5 0 0 1-7 0c0-2.5 2-4 3.5-7zM3 15h18c-1 3-4.5 5-9 5s-8-2-9-5z"></path></svg></span><div style="font-family: Merriweather, Georgia, serif; font-size: 40px; color: #181E24">3</div><div style="color: #5B626A">Aartis every day</div></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><span style="width: 64px; height: 64px; border-radius: 50%; background: #FFF1EA; display: grid; place-items: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#D63F0B" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16v12H4zM8 10h8M8 14h5"></path></svg></span><div style="font-family: Merriweather, Georgia, serif; font-size: 40px; color: #181E24">6</div><div style="color: #5B626A">Cultural classes in 2025-26</div></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><span style="width: 64px; height: 64px; border-radius: 50%; background: #FFF1EA; display: grid; place-items: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#D63F0B" stroke-width="1.8" aria-hidden="true"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"></path></svg></span><div style="font-family: Merriweather, Georgia, serif; font-size: 40px; color: #181E24">7</div><div style="color: #5B626A">Major festivals each year</div></div>
+</div>
+</section>
+
+<section style="background: #FFF8F4; padding: 100px 0">
+<div class="wrap" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px">
+<span class="chip rv" style="background: #FFFFFF"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2c2 4 5 6 5 10a5 5 0 0 1-10 0c0-4 3-6 5-10z"></path></svg></i>Campaigns</span>
+<h2 class="rv">Ongoing projects and campaigns</h2>
+<p class="rv" style="max-width: 620px; color: #5B626A">Every gift is receipted for tax purposes and goes straight to the mandir's own account.</p>
+</div>
+<div class="wrap" style="margin-top: 48px; display: flex; flex-direction: column; gap: 22px">
+<article class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); background: #FFFFFF; border: 1px solid #F1E2D9; border-radius: 28px; overflow: hidden">
+<div data-picture-slot style="min-height: 300px; background: #E9D7CB; color: #6B4A36; display: grid; place-items: center; font-size: 15px; font-weight: 600">Expansion project render</div>
+<div style="padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; font-size: 14px; color: #5B626A"><span>Raised: [AMOUNT]</span><span>Goal: <span style="color: #B8350A">[AMOUNT]</span></span></div>
+<div style="position: relative; height: 6px; border-radius: 6px; background: #181E24"><div style="width: 62%; height: 100%; border-radius: 6px; background: #D63F0B"></div><span style="position: absolute; left: 62%; top: -30px; transform: translateX(-50%); background: #181E24; color: #FFFFFF; font-size: 12px; padding: 2px 8px; border-radius: 6px">[%]</span></div>
+<h3 style="font-size: 26px">Mandir Expansion Project</h3>
+<p style="color: #5B626A">Help the mandir grow so more families can worship, learn and celebrate together. Gifts go to the Building Fund.</p>
+<a class="btn" href="CampaignDetails.dc.html" style="width: max-content">Donate Now<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a>
+</div>
+</article>
+<article class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); background: #14302B; border-radius: 28px; overflow: hidden">
+<div data-picture-slot style="min-height: 300px; background: #2A4A43; color: #E7ECEA; display: grid; place-items: center; font-size: 15px; font-weight: 600">Bhojan seva photo</div>
+<div style="padding: 32px; display: flex; flex-direction: column; gap: 14px; color: #FFFFFF">
+<div style="display: flex; justify-content: space-between; font-size: 14px; color: #CFDAD6"><span>Raised: [AMOUNT]</span><span>Goal: <span style="color: #FDBA74">[AMOUNT]</span></span></div>
+<div style="position: relative; height: 6px; border-radius: 6px; background: #FFFFFF"><div style="width: 45%; height: 100%; border-radius: 6px; background: #FF7A3D"></div><span style="position: absolute; left: 45%; top: -30px; transform: translateX(-50%); background: #FFFFFF; color: #181E24; font-size: 12px; padding: 2px 8px; border-radius: 6px">[%]</span></div>
+<h3 style="font-size: 26px; color: #FFFFFF">Jalaram Bapa Bhojan Sponsorship</h3>
+<p style="color: #D9E2DF">Sponsor the bhojan served to devotees at the monthly Jalaram Bapa Satsang.</p>
+<a class="btn" href="CampaignDetails.dc.html" style="width: max-content">Sponsor a Bhojan<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a>
+</div>
+</article>
+<article class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); background: #FFFFFF; border: 1px solid #F1E2D9; border-radius: 28px; overflow: hidden">
+<div data-picture-slot style="min-height: 300px; background: #E9D7CB; color: #6B4A36; display: grid; place-items: center; font-size: 15px; font-weight: 600">Shoebox Raiser 2026 poster</div>
+<div style="padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; font-size: 14px; color: #5B626A"><span>Raised: [AMOUNT]</span><span>Goal: <span style="color: #B8350A">[AMOUNT]</span></span></div>
+<div style="position: relative; height: 6px; border-radius: 6px; background: #181E24"><div style="width: 30%; height: 100%; border-radius: 6px; background: #D63F0B"></div><span style="position: absolute; left: 30%; top: -30px; transform: translateX(-50%); background: #181E24; color: #FFFFFF; font-size: 12px; padding: 2px 8px; border-radius: 6px">[%]</span></div>
+<h3 style="font-size: 26px">Shoebox Raiser 2026</h3>
+<p style="color: #5B626A">[Campaign summary from the Shoebox Raiser 2026 poster.]</p>
+<a class="btn" href="Campaigns.dc.html" style="width: max-content">See all campaigns<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a>
+</div>
+</article>
+</div>
+</section>
+
+<section style="position: relative; overflow: hidden; padding: 100px 0">
+<div style="position: absolute; right: -180px; top: 60px"><dc-import name="Chakra" size="{{ 460 }}" color="#D63F0B" opacity="{{ 0.07 }}" scroll="{{ true }}" hint-size="460px,460px"></dc-import></div>
+<div class="wrap" style="position: relative; display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 640px"><span class="chip rv"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2c2 4 5 6 5 10a5 5 0 0 1-10 0c0-4 3-6 5-10z"></path></svg></i>Courses</span><h2 class="rv">Classes for every age, at the mandir and online</h2></div>
+<a class="btn rv" href="Courses.dc.html">View all courses<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a>
+</div>
+<div class="wrap rv" style="position: relative; margin-top: 44px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 20px">
+<sc-for list="{{courses}}" as="c" hint-placeholder-count="6">
+<a href="CourseDetails.dc.html" style="text-decoration: none; color: #181E24; border: 1px solid #F1E2D9; border-radius: 24px; padding: 24px; display: flex; gap: 18px; align-items: flex-start; background: #FFFFFF">
+<span style="width: 56px; height: 56px; flex: none; border-radius: 16px; background: #FFF1EA; display: grid; place-items: center; font-family: 'Tiro Devanagari Hindi', serif; font-size: 22px; color: #B8350A" lang="hi">{{c.letter}}</span>
+<span style="display: flex; flex-direction: column; gap: 6px"><span style="font-family: Merriweather, Georgia, serif; font-size: 20px">{{c.name}}</span><span style="font-size: 14px; color: #5B626A">{{c.line}}</span><span style="display: flex; gap: 8px; margin-top: 4px"><span style="font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: #FFF1EA; color: #9A3412">At the mandir</span><span style="font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: #E7F0EE; color: #14302B">Online via Google Meet</span></span></span>
+</a>
+</sc-for>
+</div>
+</section>
+
+<div aria-hidden="true" style="background: #D63F0B; padding: 26px 0; overflow: hidden">
+<div class="mq" style="display: flex; width: max-content; gap: 40px; align-items: center; font-family: Merriweather, Georgia, serif; font-size: 34px; color: #FFFFFF; white-space: nowrap">
+<sc-for list="{{ticker}}" as="t" hint-placeholder-count="12"><span style="display: inline-flex; align-items: center; gap: 40px">{{t}}<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="2.5" fill="#FFFFFF"></circle><path d="M12 3v6M12 15v6M3 12h6M15 12h6M5.6 5.6l4.3 4.3M14.1 14.1l4.3 4.3M18.4 5.6l-4.3 4.3M9.9 14.1l-4.3 4.3"></path></svg></span></sc-for>
+</div>
+</div>
+
+<section style="padding: 100px 0">
+<div class="wrap" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px">
+<span class="chip rv"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2c2 4 5 6 5 10a5 5 0 0 1-10 0c0-4 3-6 5-10z"></path></svg></i>Events</span>
+<h2 class="rv">Upcoming events and activities</h2>
+</div>
+<div class="wrap" style="margin-top: 48px; display: flex; flex-direction: column; gap: 22px">
+<sc-for list="{{events}}" as="e" hint-placeholder-count="3">
+<article class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 22px; align-items: stretch">
+<div style="border: 1px solid #F1E2D9; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="font-size: 26px">{{e.title}}</h3>
+<p style="color: #5B626A">{{e.text}}</p>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #2B3138; padding: 16px 0; border-top: 1px solid #F1E2D9; border-bottom: 1px solid #F1E2D9">
+<span><strong>When:</strong> {{e.when}}</span><span><strong>Time:</strong> {{e.time}}</span><span><strong>Where:</strong> 270 Export Blvd, Mississauga</span>
+</div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><span style="font-family: Merriweather, Georgia, serif; font-size: 44px; color: #F2D6C6">{{e.num}}</span><a class="btn" href="EventDetails.dc.html">Event details<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a></div>
+</div>
+<div style="position: relative; min-height: 320px; border-radius: 28px; overflow: hidden; background: #14302B; display: grid; place-items: center">
+<dc-import name="Chakra" size="{{ 240 }}" color="#E0A526" opacity="{{ 0.35 }}" tilt="{{ 45 }}" speed="{{ 50 }}" hint-size="240px,240px"></dc-import>
+<span style="position: absolute; left: 24px; top: 24px; background: #D63F0B; color: #FFFFFF; border-radius: 14px; padding: 8px 16px; font-family: Merriweather, Georgia, serif; font-size: 20px">{{e.badge}}</span>
+</div>
+</article>
+</sc-for>
+</div>
+<div style="display: flex; justify-content: center; margin-top: 36px"><a class="btn" href="Events.dc.html">View the full calendar<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a></div>
+</section>
+
+<section style="background: #FFF8F4; padding: 100px 0">
+<div class="wrap" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px">
+<span class="chip rv" style="background: #FFFFFF"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2c2 4 5 6 5 10a5 5 0 0 1-10 0c0-4 3-6 5-10z"></path></svg></i>Gallery</span>
+<h2 class="rv">Moments from the mandir</h2>
+<div role="group" aria-label="Filter photos" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 8px">
+<button type="button" aria-pressed="true" style="min-height: 44px; padding: 0 22px; border-radius: 999px; border: 0; background: #D63F0B; color: #FFFFFF; font: 600 15px 'DM Sans', sans-serif">All</button>
+<button type="button" aria-pressed="false" style="min-height: 44px; padding: 0 22px; border-radius: 999px; border: 0; background: #FFFFFF; color: #181E24; font: 500 15px 'DM Sans', sans-serif">Festivals</button>
+<button type="button" aria-pressed="false" style="min-height: 44px; padding: 0 22px; border-radius: 999px; border: 0; background: #FFFFFF; color: #181E24; font: 500 15px 'DM Sans', sans-serif">Aarti</button>
+<button type="button" aria-pressed="false" style="min-height: 44px; padding: 0 22px; border-radius: 999px; border: 0; background: #FFFFFF; color: #181E24; font: 500 15px 'DM Sans', sans-serif">Community</button>
+<button type="button" aria-pressed="false" style="min-height: 44px; padding: 0 22px; border-radius: 999px; border: 0; background: #FFFFFF; color: #181E24; font: 500 15px 'DM Sans', sans-serif">Banquet hall</button>
+</div>
+</div>
+<div class="wrap rv" style="margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 18px">
+<div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Holi celebration</div>
+<div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Evening aarti</div>
+<div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Mandir murtis</div>
+<div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Seniors dinner</div>
+<div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Diwali diyas</div>
+<div data-picture-slot style="aspect-ratio: 1 / 1; border-radius: 24px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Banquet hall</div>
+</div>
+</section>
+
+<section style="position: relative; overflow: hidden; background: #14302B; padding: 110px 0">
+<div style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%)"><dc-import name="Chakra" size="{{ 760 }}" color="#E0A526" opacity="{{ 0.1 }}" tilt="{{ 60 }}" speed="{{ 90 }}" hint-size="760px,760px"></dc-import></div>
+<div class="wrap" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 620px">
+<span class="chip rv" style="background: #1F453E; color: #FFFFFF"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2c2 4 5 6 5 10a5 5 0 0 1-10 0c0-4 3-6 5-10z"></path></svg></i>Live darshan</span>
+<h2 class="rv" style="color: #FFFFFF">Join the evening aarti from anywhere</h2>
+<p class="rv" style="color: #D9E2DF; font-size: 18px">Families in Canada and around the world watch the mandir's aartis, katha and festival celebrations live on our YouTube channel.</p>
+</div>
+<a href="LiveDarshan.dc.html" aria-label="Watch live" class="rv" style="width: 140px; height: 140px; border-radius: 50%; background: #D63F0B; display: grid; place-items: center; box-shadow: 0 0 0 18px rgba(214, 63, 11, 0.22), 0 0 0 36px rgba(214, 63, 11, 0.1)"><svg width="40" height="40" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></a>
+</div>
+</section>
+
+<section class="wrap" style="padding: 100px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<span class="chip rv"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2c2 4 5 6 5 10a5 5 0 0 1-10 0c0-4 3-6 5-10z"></path></svg></i>Questions</span>
+<h2 class="rv">Questions devotees often ask</h2>
+<div class="rv" style="margin-top: 12px; border: 1px solid #F1E2D9; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<h3>Still have a question?</h3>
+<p style="color: #5B626A">The front office is happy to help with bookings, donations and programs.</p>
+<a class="btn" href="Contact.dc.html" style="width: max-content">Contact us<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a>
+</div>
+</div>
+<div class="faq rv" style="display: flex; flex-direction: column; gap: 14px">
+<details open><summary>How can I donate and get a tax receipt?</summary><p>Donate online through our secure giving page and an official receipt is emailed automatically. You can also give at the front office by bank card, credit card, cash, cheque or e-transfer to admin@rammandir.ca.</p></details>
+<details><summary>What are the daily aarti timings?</summary><p>Morning aarti is at 8:00 AM, afternoon aarti at 12:00 PM and evening aarti at 8:00 PM. See the full weekly schedule for special pujas.</p></details>
+<details><summary>How do I register my child for classes?</summary><p>Choose a class on the Courses page and enroll online. Online students receive a Google Meet link for each session.</p></details>
+<details><summary>Can I book the banquet hall?</summary><p>Yes. The hall has a stage, sound system, mandap and bridal room. Send a booking request or call 905-696-8886.</p></details>
+<details><summary>Where can ashes be immersed?</summary><p>There are five sites approved by the Hindu Federation. See Disposition of Ashes for directions.</p></details>
+</div>
+</section>
+
+<section style="background: #FFF8F4; padding: 100px 0">
+<div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 0; background: #FFFFFF; border-radius: 28px; overflow: hidden; border: 1px solid #F1E2D9; padding: 0">
+<div data-picture-slot style="min-height: 520px; background: #E9D7CB; color: #6B4A36; display: grid; place-items: center; font-size: 15px; font-weight: 600">Volunteers serving Preeti Bhoj</div>
+<form class="rv" style="padding: 40px; display: flex; flex-direction: column; gap: 18px">
+<span class="chip"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2c2 4 5 6 5 10a5 5 0 0 1-10 0c0-4 3-6 5-10z"></path></svg></i>Help and donate</span>
+<h2 style="font-size: 36px">Your support keeps the lamps lit</h2>
+<fieldset style="border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px"><legend style="font-size: 14px; font-weight: 600; margin-bottom: 8px">Choose a fund</legend>
+<sc-for list="{{funds}}" as="f" hint-placeholder-count="3"><button type="button" aria-pressed="{{f.on}}" onClick="{{f.pick}}" style="text-align: left; min-height: 52px; padding: 0 18px; border-radius: 16px; border: 1.5px solid {{f.border}}; background: {{f.bg}}; font: 500 15px 'DM Sans', sans-serif; color: #181E24; cursor: pointer">{{f.name}}</button></sc-for>
+</fieldset>
+<div style="display: flex; gap: 8px; background: #FFF1EA; border-radius: 999px; padding: 4px; width: max-content">
+<sc-for list="{{freqs}}" as="q" hint-placeholder-count="2"><button type="button" aria-pressed="{{q.on}}" onClick="{{q.pick}}" style="min-height: 44px; padding: 0 20px; border-radius: 999px; border: 0; background: {{q.bg}}; color: {{q.fg}}; font: 600 14px 'DM Sans', sans-serif; cursor: pointer">{{q.name}}</button></sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{amounts}}" as="m" hint-placeholder-count="5"><button type="button" aria-pressed="{{m.on}}" onClick="{{m.pick}}" style="min-width: 76px; min-height: 48px; padding: 0 16px; border-radius: 999px; border: 0; background: {{m.bg}}; color: {{m.fg}}; font: 600 15px 'DM Sans', sans-serif; cursor: pointer">{{m.label}}</button></sc-for>
+</div>
+<a class="btn" href="https://www.kind-path.org/give/mississauga-s-ram-mandir" style="width: max-content">Continue to secure giving<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a>
+<p style="font-size: 14px; color: #5B626A">Secure giving by KindPath. Your official tax receipt is emailed automatically.</p>
+</form>
+</div>
+</section>
+
+<section style="padding: 100px 0 110px">
+<div class="wrap" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px">
+<span class="chip rv"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2c2 4 5 6 5 10a5 5 0 0 1-10 0c0-4 3-6 5-10z"></path></svg></i>News</span>
+<h2 class="rv">Latest updates from the mandir</h2>
+</div>
+<div class="wrap rv" style="margin-top: 44px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 22px">
+<article style="border: 1px solid #F1E2D9; border-radius: 24px; overflow: hidden"><div data-picture-slot style="aspect-ratio: 16 / 10; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Navratri message</div><div style="padding: 22px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 13px; font-weight: 600; color: #B8350A">Message</span><h3 style="font-size: 20px">Pandit Sharma's message for Navratri</h3><a href="Gallery.dc.html" style="font-weight: 600">Watch the message</a></div></article>
+<article style="border: 1px solid #F1E2D9; border-radius: 24px; overflow: hidden"><div data-picture-slot style="aspect-ratio: 16 / 10; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Holi 2024</div><div style="padding: 22px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 13px; font-weight: 600; color: #B8350A">Gallery</span><h3 style="font-size: 20px">Holi Celebration 2024 photos</h3><a href="Gallery.dc.html" style="font-weight: 600">View the album</a></div></article>
+<article style="border: 1px solid #F1E2D9; border-radius: 24px; overflow: hidden"><div data-picture-slot style="aspect-ratio: 16 / 10; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Seniors dinner 2023</div><div style="padding: 22px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 13px; font-weight: 600; color: #B8350A">Gallery</span><h3 style="font-size: 20px">Seniors Dinner 2023 photos</h3><a href="Gallery.dc.html" style="font-weight: 600">View the album</a></div></article>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,540px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":11600}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { fund: 0, freq: 0, amount: 1 };
+  }
+  renderVals() {
+    const s = this.state;
+    const fundNames = ['Building Fund (Expansion Project)', 'General Fund', 'Jalaram Bapa Bhojan Sponsorship'];
+    const amountLabels = ['$11', '$21', '$51', '$101', 'Custom'];
+    return {
+      courses: [
+        { letter: 'बा', name: 'Baal Vihaar', line: 'Weekly values, stories and bhajans for children' },
+        { letter: 'हि', name: 'Hindi', line: 'Reading, writing and conversation' },
+        { letter: 'सं', name: 'Music', line: 'Vocal music and bhajan singing' },
+        { letter: 'ता', name: 'Tabla', line: 'Rhythm and tabla technique' },
+        { letter: 'बां', name: 'Flute', line: 'Bansuri for beginners and up' },
+        { letter: 'क', name: 'Kathak', line: 'Classical Kathak dance' }
+      ],
+      ticker: ['Donate Now', 'Book a Puja', 'Join a Class', 'Volunteer', 'Watch Live Aarti', 'Become a Member',
+               'Donate Now', 'Book a Puja', 'Join a Class', 'Volunteer', 'Watch Live Aarti', 'Become a Member'],
+      events: [
+        { num: '01', badge: 'Every Sunday', title: 'Sunday Morning Satsang', text: 'Bhajans, katha and prayer, followed by the afternoon aarti.', when: 'Every Sunday', time: '10:00 AM' },
+        { num: '02', badge: 'Every Saturday', title: 'Hanuman Chalisa and Aarti', text: 'Recite the Hanuman Chalisa together before the evening aarti.', when: 'Every Saturday', time: '7:45 PM to 8:00 PM' },
+        { num: '03', badge: 'Monthly', title: 'Sunderkand Path and Satya Narayan Pooja', text: 'A monthly path and pooja open to all families.', when: '[DATE]', time: '[TIME]' }
+      ],
+      funds: fundNames.map((name, i) => ({
+        name, on: s.fund === i ? 'true' : 'false',
+        border: s.fund === i ? '#D63F0B' : '#EBDCD2', bg: s.fund === i ? '#FFF1EA' : '#FFFFFF',
+        pick: () => this.setState({ fund: i })
+      })),
+      freqs: ['One-time', 'Monthly'].map((name, i) => ({
+        name, on: s.freq === i ? 'true' : 'false',
+        bg: s.freq === i ? '#14302B' : 'transparent', fg: s.freq === i ? '#FFFFFF' : '#181E24',
+        pick: () => this.setState({ freq: i })
+      })),
+      amounts: amountLabels.map((label, i) => ({
+        label, on: s.amount === i ? 'true' : 'false',
+        bg: s.amount === i ? '#D63F0B' : '#F6F6F7', fg: s.amount === i ? '#FFFFFF' : '#181E24',
+        pick: () => this.setState({ amount: i })
+      }))
+    };
+  }
+}
+</script>
+</body>
+</html>

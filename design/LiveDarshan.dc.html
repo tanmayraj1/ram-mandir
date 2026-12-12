@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Live darshan</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Merriweather:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff;color:#2B3138;font:16px/1.6 'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box}em,i{font-style:normal}a{color:#C2410C}a:hover{color:#9A3412}
+h1,h2,h3{font-family:Merriweather,Georgia,serif;font-weight:400;margin:0;color:#181E24;line-height:1.25}p{margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:6px 7px 6px 22px;border-radius:999px;background:#D63F0B;color:#fff;font:600 15px 'DM Sans',sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#B8350A;color:#fff}
+.ar{width:34px;height:34px;border-radius:50%;background:#fff;color:#D63F0B;display:grid;place-items:center;flex:none}
+.vid{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:#181E24}
+.st{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid #F3E7E0}
+.spin{animation:spin 60s linear infinite}.pulse{animation:pulse 1.6s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(220,38,38,0)}}
+@supports (animation-timeline:view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 26%}}
+@keyframes rv{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="width: 100%; overflow: hidden">
+<dc-import name="Header" active="Live" hint-size="100%,136px"></dc-import>
+<dc-import name="PageHero" title="Live Darshan" crumb="Live Darshan" hint-size="100%,400px"></dc-import>
+
+<div style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 90px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<main style="flex: 999 1 600px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div style="position: relative; aspect-ratio: 16 / 9; border-radius: 28px; overflow: hidden">
+<div data-picture-slot style="position: absolute; inset: 0; background: #14302B; color: #E7ECEA; display: grid; place-items: center; font-weight: 600">Live stream frame (YouTube)</div>
+<span style="position: absolute; left: 20px; top: 20px; display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: #FFFFFF; font-size: 14px; font-weight: 700; color: #B91C1C"><span class="pulse" style="width: 10px; height: 10px; border-radius: 50%; background: #DC2626; box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.6)"></span>LIVE</span>
+<a href="https://www.youtube.com/watch?v=sNwPTtB9eU4" aria-label="Watch live on YouTube" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 100px; height: 100px; border-radius: 50%; background: #D63F0B; display: grid; place-items: center; box-shadow: 0 0 0 16px rgba(214, 63, 11, 0.25)"><svg width="32" height="32" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></a>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px">
+<div><h1 style="font-size: 30px">Mississauga's Ram Mandir Live Channel</h1><p style="color: #5B626A">Evening Aarti · streaming now</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><button type="button" style="min-height: 48px; padding: 0 20px; border-radius: 999px; border: 1px solid #E2D3CA; background: #FFFFFF; font: 600 15px 'DM Sans', sans-serif; color: #181E24; display: inline-flex; align-items: center; gap: 8px; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"></path></svg>Notify me when live</button><a href="https://www.youtube.com/c/MississaugaRamMandir" style="min-height: 48px; padding: 0 20px; border-radius: 999px; background: #181E24; color: #FFFFFF; font-weight: 600; display: inline-flex; align-items: center; text-decoration: none">Open YouTube channel</a></div>
+</div>
+</main>
+<aside style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="position: relative; overflow: hidden; background: #D63F0B; border-radius: 28px; padding: 26px; color: #FFFFFF; display: flex; flex-direction: column; gap: 12px">
+<div style="position: absolute; right: -40px; bottom: -40px"><dc-import name="Diya" size="{{ 160 }}" hint-size="160px,160px"></dc-import></div>
+<h2 style="position: relative; font-size: 24px; color: #FFFFFF">Offer during this aarti</h2>
+<p style="position: relative; max-width: 220px">Make an offering from wherever you are watching.</p>
+<a href="https://www.kind-path.org/give/mississauga-s-ram-mandir" style="position: relative; align-self: flex-start; min-height: 48px; padding: 0 22px; border-radius: 999px; background: #FFFFFF; color: #181E24; font-weight: 600; display: inline-flex; align-items: center; text-decoration: none">Make an offering</a>
+</div>
+<div style="border: 1px solid #F1E2D9; border-radius: 28px; padding: 22px 24px">
+<h2 style="font-size: 22px; margin-bottom: 6px">Today's streams</h2>
+<div class="st"><span>Morning Aarti</span><span style="color: #5B626A">8:00 AM · Ended</span></div>
+<div class="st"><span>Afternoon Aarti</span><span style="color: #5B626A">12:00 PM · Ended</span></div>
+<div class="st" style="border-bottom: 0"><span style="font-weight: 600">Evening Aarti</span><span style="color: #B91C1C; font-weight: 600">8:00 PM · Live</span></div>
+</div>
+<form style="background: #FFF1EA; border-radius: 28px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="font-size: 22px">Send a prayer request</h2>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Name and occasion<textarea rows="3" placeholder="Names to include in the sankalp" style="border: 0; border-radius: 18px; padding: 14px 16px; font: 15px 'DM Sans', sans-serif; resize: vertical"></textarea></label>
+<button type="button" class="btn">Send request<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></button>
+</form>
+</aside>
+</div>
+
+<section style="position: relative; overflow: hidden; background: #FFF8F4; padding: 90px 0 100px">
+<div style="position: absolute; right: -120px; top: 20px"><dc-import name="Chakra" size="{{ 380 }}" color="#D63F0B" opacity="{{ 0.07 }}" tilt="{{ 30 }}" hint-size="380px,380px"></dc-import></div>
+<div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 32px">
+<h2 class="rv" style="font-size: clamp(30px, 3vw, 42px)">Video library</h2>
+<div class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 22px">
+<a class="vid" href="https://www.youtube.com/c/MississaugaRamMandir"><div data-picture-slot style="aspect-ratio: 16 / 9; border-radius: 22px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Video thumbnail</div><span style="font-family: Merriweather, Georgia, serif; font-size: 19px">Pandit Sharma's message for Shivratri</span></a>
+<a class="vid" href="https://www.youtube.com/c/MississaugaRamMandir"><div data-picture-slot style="aspect-ratio: 16 / 9; border-radius: 22px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Video thumbnail</div><span style="font-family: Merriweather, Georgia, serif; font-size: 19px">Pandit Sharma's message for Navratri</span></a>
+<a class="vid" href="https://www.youtube.com/c/MississaugaRamMandir"><div data-picture-slot style="aspect-ratio: 16 / 9; border-radius: 22px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Video thumbnail</div><span style="font-family: Merriweather, Georgia, serif; font-size: 19px">Pandit Sharma's message for New Year</span></a>
+</div>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,540px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2500}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

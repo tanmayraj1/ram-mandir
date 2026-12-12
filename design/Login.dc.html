@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sign in</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Merriweather:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff;color:#2B3138;font:16px/1.6 'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box}em,i{font-style:normal}a{color:#C2410C}a:hover{color:#9A3412}
+h1,h2,h3,h4{font-family:Merriweather,Georgia,serif;font-weight:400;margin:0;color:#181E24;line-height:1.25}p{margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:6px 7px 6px 22px;border-radius:999px;background:#D63F0B;color:#fff;font:600 15px 'DM Sans',sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#B8350A;color:#fff}
+.ar{width:34px;height:34px;border-radius:50%;background:#fff;color:#D63F0B;display:grid;place-items:center;flex:none}
+.fld{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500;color:#181E24}
+.fld input{min-height:52px;border:1px solid transparent;border-radius:999px;background:#F5F5F6;padding:0 20px;font:15px 'DM Sans',sans-serif;color:#181E24}
+.fld input:focus{outline:2px solid #D63F0B;outline-offset:1px}
+.spin{animation:spin 60s linear infinite}.flick{animation:flick 1.6s ease-in-out infinite;transform-origin:50% 100%;transform-box:fill-box}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes flick{50%{transform:scale(.9,1.08) skewX(-4deg)}}
+@supports (animation-timeline:view()){.sc{animation:spin linear both;animation-timeline:scroll(root)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="width: 100%; overflow: hidden">
+<dc-import name="Header" active="None" hint-size="100%,136px"></dc-import>
+<dc-import name="PageHero" title="Sign In" crumb="Sign In" hint-size="100%,400px"></dc-import>
+
+<section style="max-width: 1080px; margin: 0 auto; padding: 40px 24px 110px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); border: 1px solid #F1E2D9; border-radius: 32px; overflow: hidden">
+
+<div style="position: relative; overflow: hidden; background: #14302B; color: #FFFFFF; padding: 44px 40px; display: flex; flex-direction: column; gap: 18px">
+<div style="position: absolute; right: -90px; bottom: -90px">
+<sc-if value="{{isDonor}}" hint-placeholder-val="{{ true }}"><dc-import name="Diya" size="{{ 300 }}" hint-size="300px,300px"></dc-import></sc-if>
+<sc-if value="{{isClasses}}" hint-placeholder-val="{{ false }}"><dc-import name="Chakra" size="{{ 320 }}" color="#E0A526" opacity="{{ 0.35 }}" tilt="{{ 45 }}" speed="{{ 30 }}" hint-size="320px,320px"></dc-import></sc-if>
+</div>
+<h2 style="position: relative; font-size: 30px; color: #FFFFFF">Choose your portal</h2>
+<p style="position: relative; color: #D9E2DF">One sign-in for every member of your family. Pick where you want to go.</p>
+<div role="radiogroup" aria-label="Portal" style="position: relative; display: flex; flex-direction: column; gap: 12px; margin-top: 6px">
+<sc-for list="{{portals}}" as="p" hint-placeholder-count="2">
+<button type="button" role="radio" aria-checked="{{p.on}}" onClick="{{p.pick}}" style="text-align: left; display: flex; gap: 16px; align-items: flex-start; padding: 18px 20px; border-radius: 22px; border: 1.5px solid {{p.border}}; background: {{p.bg}}; color: #FFFFFF; cursor: pointer; font-family: 'DM Sans', sans-serif">
+<span style="width: 22px; height: 22px; flex: none; margin-top: 3px; border-radius: 50%; border: 2px solid #FFFFFF; display: grid; place-items: center"><span style="width: 10px; height: 10px; border-radius: 50%; background: {{p.dot}}"></span></span>
+<span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Merriweather, Georgia, serif; font-size: 19px">{{p.name}}</span><span style="font-size: 14px; color: #D9E2DF">{{p.line}}</span></span>
+</button>
+</sc-for>
+</div>
+<ul style="position: relative; margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #E7ECEA; max-width: 300px">
+<sc-for list="{{perks}}" as="k" hint-placeholder-count="4"><li style="display: flex; gap: 10px; align-items: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FDBA74" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg>{{k}}</li></sc-for>
+</ul>
+</div>
+
+<div style="padding: 44px 40px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; gap: 6px; background: #FFF1EA; border-radius: 999px; padding: 4px; width: max-content">
+<button type="button" aria-pressed="{{signinOn}}" onClick="{{toSignin}}" style="min-height: 44px; padding: 0 20px; border-radius: 999px; border: 0; background: {{signinBg}}; color: {{signinFg}}; font: 600 14px 'DM Sans', sans-serif; cursor: pointer">Sign in</button>
+<button type="button" aria-pressed="{{signupOn}}" onClick="{{toSignup}}" style="min-height: 44px; padding: 0 20px; border-radius: 999px; border: 0; background: {{signupBg}}; color: {{signupFg}}; font: 600 14px 'DM Sans', sans-serif; cursor: pointer">Create account</button>
+</div>
+<h1 style="font-size: 30px">{{heading}}</h1>
+<p style="color: #5B626A">{{sub}}</p>
+
+<sc-if value="{{stepEmail}}" hint-placeholder-val="{{ true }}">
+<form style="display: flex; flex-direction: column; gap: 14px">
+<sc-if value="{{isSignup}}" hint-placeholder-val="{{ false }}">
+<label class="fld">Full name<input type="text" autocomplete="name" placeholder="Your name"></label>
+<label class="fld">Phone<input type="tel" autocomplete="tel" placeholder="905-000-0000"></label>
+</sc-if>
+<label class="fld">Email<input type="email" autocomplete="email" placeholder="you@example.com"></label>
+<button type="button" class="btn" onClick="{{sendCode}}">Email me a sign-in code<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></button>
+<div style="display: flex; align-items: center; gap: 12px; color: #5B626A; font-size: 14px"><span style="flex: 1; height: 1px; background: #EFE2DA"></span>or<span style="flex: 1; height: 1px; background: #EFE2DA"></span></div>
+<button type="button" onClick="{{sendCode}}" style="min-height: 52px; border-radius: 999px; border: 1px solid #E2D3CA; background: #FFFFFF; font: 600 15px 'DM Sans', sans-serif; color: #181E24; display: flex; align-items: center; justify-content: center; gap: 10px; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7.3z" fill="#4285F4"></path><path d="M12 22c2.7 0 5-.9 6.6-2.5l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6A10 10 0 0 0 12 22z" fill="#34A853"></path><path d="M6.4 13.9a6 6 0 0 1 0-3.8V7.5H3.1a10 10 0 0 0 0 9z" fill="#FBBC05"></path><path d="M12 6c1.5 0 2.8.5 3.8 1.5l2.9-2.9A10 10 0 0 0 3.1 7.5l3.3 2.6C7.2 7.8 9.4 6 12 6z" fill="#EA4335"></path></svg>Continue with Google</button>
+</form>
+</sc-if>
+
+<sc-if value="{{stepCode}}" hint-placeholder-val="{{ false }}">
+<form style="display: flex; flex-direction: column; gap: 14px">
+<label class="fld">6-digit code from your email<input type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="000000" style="letter-spacing: 0.4em; font-size: 20px"></label>
+<button type="button" class="btn" onClick="{{verify}}">Verify and continue<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></button>
+<button type="button" onClick="{{back}}" style="min-height: 44px; border: 0; background: none; color: #B8350A; font: 600 15px 'DM Sans', sans-serif; cursor: pointer">Use a different email</button>
+</form>
+</sc-if>
+
+<sc-if value="{{stepDone}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 16px; padding: 24px; border-radius: 24px; background: #FFF1EA">
+<div style="display: flex; align-items: center; gap: 12px"><span style="width: 44px; height: 44px; border-radius: 50%; background: #14302B; display: grid; place-items: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg></span><span style="font-family: Merriweather, Georgia, serif; font-size: 20px; color: #181E24">You are signed in</span></div>
+<a class="btn" href="{{portalHref}}">Open {{portalName}}<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a>
+</div>
+</sc-if>
+<p style="font-size: 14px; color: #5B626A">No passwords to remember. We email you a code each time you sign in. Need help? Call 905-696-8886.</p>
+</div>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,540px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1900}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { portal: 'donor', step: 0, mode: 'signin' };
+  }
+  renderVals() {
+    const s = this.state;
+    const donor = s.portal === 'donor';
+    const signup = s.mode === 'signup';
+    const list = [
+      { id: 'donor', name: 'Donations and receipts', line: 'Your giving history, tax receipts and pledges' },
+      { id: 'classes', name: 'Classes and cultural programs', line: 'Your courses, Google Meet links and performances' }
+    ];
+    return {
+      isDonor: donor, isClasses: !donor, isSignup: signup,
+      portals: list.map((p) => ({
+        ...p, on: s.portal === p.id ? 'true' : 'false',
+        border: s.portal === p.id ? '#FDBA74' : '#3B5F57',
+        bg: s.portal === p.id ? '#1F453E' : 'transparent',
+        dot: s.portal === p.id ? '#FDBA74' : 'transparent',
+        pick: () => this.setState({ portal: p.id, step: s.step === 2 ? 2 : s.step })
+      })),
+      perks: donor
+        ? ['Download official tax receipts', 'See every gift by fund', 'Track pledges and monthly giving', 'Update your receipt address']
+        : ['Join live classes on Google Meet', 'See your weekly timetable', 'Register for cultural performances', 'Download certificates'],
+      heading: signup ? 'Create your account' : 'Welcome back',
+      sub: donor ? 'Sign in to the donation portal.' : 'Sign in to the classes and cultural programs portal.',
+      signinOn: signup ? 'false' : 'true', signupOn: signup ? 'true' : 'false',
+      signinBg: signup ? 'transparent' : '#D63F0B', signinFg: signup ? '#181E24' : '#FFFFFF',
+      signupBg: signup ? '#D63F0B' : 'transparent', signupFg: signup ? '#FFFFFF' : '#181E24',
+      toSignin: () => this.setState({ mode: 'signin', step: 0 }),
+      toSignup: () => this.setState({ mode: 'signup', step: 0 }),
+      stepEmail: s.step === 0, stepCode: s.step === 1, stepDone: s.step === 2,
+      sendCode: () => this.setState({ step: 1 }),
+      verify: () => this.setState({ step: 2 }),
+      back: () => this.setState({ step: 0 }),
+      portalHref: donor ? 'DonorPortal.dc.html' : 'ClassPortal.dc.html',
+      portalName: donor ? 'the donation portal' : 'the classes portal'
+    };
+  }
+}
+</script>
+</body>
+</html>

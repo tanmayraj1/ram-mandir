@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Course details: Tabla</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Merriweather:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff;color:#2B3138;font:16px/1.6 'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box}a{color:#C2410C}a:hover{color:#9A3412}
+h1,h2,h3{font-family:Merriweather,Georgia,serif;font-weight:400;margin:0;color:#181E24;line-height:1.25}p{margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:6px 7px 6px 22px;border-radius:999px;background:#D63F0B;color:#fff;font:600 15px 'DM Sans',sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#B8350A;color:#fff}
+.ar{width:34px;height:34px;border-radius:50%;background:#fff;color:#D63F0B;display:grid;place-items:center;flex:none}
+.fld{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500;color:#181E24}
+.fld input{min-height:48px;border:0;border-radius:999px;background:#FFFFFF;padding:0 18px;font:15px 'DM Sans',sans-serif;color:#181E24}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;border:1px solid #F1E2D9;border-radius:20px;font-size:15px}
+.t th,.t td{padding:14px 18px;text-align:left;border-bottom:1px solid #F3E7E0}.t thead th{background:#FFF1EA;font-size:13px;font-weight:600}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
+.spin{animation:spin 60s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+@supports (animation-timeline:view()){.sc{animation:spin linear both;animation-timeline:scroll(root)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="width: 100%; overflow: hidden">
+<dc-import name="Header" active="Courses" hint-size="100%,136px"></dc-import>
+<dc-import name="PageHero" title="Course Details" crumb="Courses · Tabla Classes" hint-size="100%,400px"></dc-import>
+
+<div style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 100px; display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+<main style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div data-picture-slot style="aspect-ratio: 16 / 9; border-radius: 28px; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-weight: 600">Tabla class photo or class flyer</div>
+<h1 style="font-size: 40px">Tabla Classes</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; background: #FFF1EA; border-radius: 999px; padding: 8px; width: max-content; max-width: 100%">
+<span style="display: inline-flex; align-items: center; gap: 8px; padding: 4px 14px 4px 4px; font-size: 14px"><span style="width: 36px; height: 36px; border-radius: 50%; background: #D63F0B; display: grid; place-items: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></span><span><strong>Weekly</strong> · Term 2025-26</span></span>
+<span style="display: inline-flex; align-items: center; gap: 8px; padding: 4px 14px 4px 4px; font-size: 14px"><span style="width: 36px; height: 36px; border-radius: 50%; background: #D63F0B; display: grid; place-items: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M9 18V6l10-2v12"></path><circle cx="6" cy="18" r="3"></circle><circle cx="16" cy="16" r="3"></circle></svg></span><span><strong>Music</strong> · School of Arts</span></span>
+<span style="display: inline-flex; align-items: center; gap: 8px; padding: 4px 14px 4px 4px; font-size: 14px"><span style="width: 36px; height: 36px; border-radius: 50%; background: #D63F0B; display: grid; place-items: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"></rect><path d="m16 10 6-4v12l-6-4"></path></svg></span><span><strong>Mandir or online</strong></span></span>
+</div>
+<p style="color: #5B626A">The tabla is the heartbeat of bhajan and kirtan. Students learn to sit and hold the instrument, play the basic bols, and keep common taals, building toward accompanying bhajans at the mandir. [Teacher to confirm course outline.]</p>
+<h2 style="font-size: 28px">Batches and timings</h2>
+<div style="overflow-x: auto">
+<table class="t">
+<thead><tr><th scope="col" style="width: 28%">Batch</th><th scope="col" style="width: 22%">Day</th><th scope="col" style="width: 22%">Time</th><th scope="col" style="width: 28%">Where</th></tr></thead>
+<tbody>
+<tr><th scope="row" style="font-weight: 600">Beginner</th><td>[DAY]</td><td>[TIME]</td><td>At the mandir</td></tr>
+<tr><th scope="row" style="font-weight: 600">Beginner, online</th><td>[DAY]</td><td>[TIME]</td><td>Google Meet</td></tr>
+<tr><th scope="row" style="font-weight: 600">Intermediate</th><td>[DAY]</td><td>[TIME]</td><td>At the mandir</td></tr>
+</tbody>
+</table>
+</div>
+<h2 style="font-size: 28px">Joining online</h2>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+<li style="display: flex; gap: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D63F0B" stroke-width="2.5" style="flex: none; margin-top: 3px" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg>A Google Meet link is emailed after enrollment and shown in the classes portal.</li>
+<li style="display: flex; gap: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D63F0B" stroke-width="2.5" style="flex: none; margin-top: 3px" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg>Use a laptop or tablet with the camera on so the teacher can see hand position.</li>
+<li style="display: flex; gap: 12px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D63F0B" stroke-width="2.5" style="flex: none; margin-top: 3px" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg>Online students are welcome to perform at mandir festivals with their class.</li>
+</ul>
+<div style="display: flex; gap: 18px; align-items: center; border: 1px solid #F1E2D9; border-radius: 24px; padding: 20px">
+<div data-picture-slot style="width: 84px; height: 84px; flex: none; border-radius: 50%; background: #EAD9CE; color: #6B4A36; display: grid; place-items: center; font-size: 12px; font-weight: 600">Photo</div>
+<div><div style="font-size: 13px; color: #5B626A">Teacher</div><div style="font-family: Merriweather, Georgia, serif; font-size: 21px; color: #181E24">[Teacher name]</div><p style="font-size: 14px; color: #5B626A">[Short teacher bio]</p></div>
+</div>
+</main>
+
+<aside style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<div style="background: #FFF1EA; border-radius: 28px; padding: 26px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="font-size: 24px">Enroll in Tabla</h2>
+<sc-if value="{{notDone}}" hint-placeholder-val="{{ true }}">
+<form style="display: flex; flex-direction: column; gap: 14px">
+<fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px"><legend style="font-size: 14px; font-weight: 600; margin-bottom: 6px">How will the student attend?</legend>
+<sc-for list="{{modes}}" as="m" hint-placeholder-count="2"><button type="button" aria-pressed="{{m.on}}" onClick="{{m.pick}}" style="text-align: left; min-height: 50px; padding: 0 16px; border-radius: 16px; border: 1.5px solid {{m.border}}; background: #FFFFFF; font: 500 15px 'DM Sans', sans-serif; color: #181E24; cursor: pointer">{{m.name}}</button></sc-for>
+</fieldset>
+<label class="fld">Student name<input type="text" placeholder="Full name"></label>
+<label class="fld">Student age<input type="number" min="3" placeholder="Age"></label>
+<label class="fld">Parent or student email<input type="email" placeholder="you@example.com"></label>
+<label class="fld">Phone<input type="tel" placeholder="905-000-0000"></label>
+<div style="display: flex; justify-content: space-between; align-items: baseline; padding-top: 6px; border-top: 1px solid #EBD3C5"><span style="font-weight: 600">Term fee</span><span style="font-family: Merriweather, Georgia, serif; font-size: 24px; color: #181E24">[FEE]</span></div>
+<button type="button" class="btn" onClick="{{enroll}}">Enroll and pay<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></button>
+</form>
+</sc-if>
+<sc-if value="{{done}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="width: 48px; height: 48px; border-radius: 50%; background: #14302B; display: grid; place-items: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg></span>
+<p style="font-family: Merriweather, Georgia, serif; font-size: 20px; color: #181E24">Enrollment received</p>
+<p style="color: #2B3138">{{doneText}}</p>
+<a class="btn" href="ClassPortal.dc.html">Go to the classes portal<span class="ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a>
+</div>
+</sc-if>
+<p style="font-size: 14px; color: #5B626A">Prefer the current form? <a href="https://docs.google.com/forms/d/e/1FAIpQLSdIMyhxKiR1F561TqaNOsVr8UPttA2KkIGydQXkJRBiQUfxlQ/viewform?usp=pp_url">Register with the Google Form</a>.</p>
+</div>
+<div style="position: relative; overflow: hidden; background: #14302B; border-radius: 28px; padding: 26px; color: #FFFFFF; display: flex; flex-direction: column; gap: 12px">
+<div style="position: absolute; right: -70px; bottom: -70px"><dc-import name="Chakra" size="{{ 220 }}" color="#E0A526" opacity="{{ 0.25 }}" tilt="{{ 45 }}" hint-size="220px,220px"></dc-import></div>
+<h2 style="position: relative; font-size: 24px; color: #FFFFFF">Need help?</h2>
+<p style="position: relative; color: #D9E2DF">Questions about classes, fees or timings? Contact the mandir office.</p>
+<a href="tel:9056968886" style="position: relative; color: #FFFFFF; font-weight: 600">905-696-8886</a>
+<a href="mailto:admin@rammandir.ca" style="position: relative; color: #FFFFFF; font-weight: 600">admin@rammandir.ca</a>
+</div>
+</aside>
+</div>
+
+<dc-import name="Footer" hint-size="100%,540px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2800}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { mode: 1, done: false };
+  }
+  renderVals() {
+    const s = this.state;
+    return {
+      modes: ['At the mandir', 'Online via Google Meet'].map((name, i) => ({
+        name, on: s.mode === i ? 'true' : 'false', border: s.mode === i ? '#D63F0B' : '#EBDCD2',
+        pick: () => this.setState({ mode: i })
+      })),
+      enroll: () => this.setState({ done: true }),
+      done: s.done, notDone: !s.done,
+      doneText: s.mode === 1
+        ? 'Your Google Meet link and a calendar invite are on their way by email. The link is also in the classes portal.'
+        : 'Your class details are on their way by email. See you at the mandir.'
+    };
+  }
+}
+</script>
+</body>
+</html>
