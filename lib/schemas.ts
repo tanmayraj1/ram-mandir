@@ -50,22 +50,13 @@ export type PrayerValues = z.input<typeof prayerSchema>;
 
 export const bookingSchema = z.object({
   service: z.string().min(1, 'Choose a puja or sanskar.'),
-  name: z.string().trim().min(2, 'Enter your name.'),
-  phone,
-  email,
   date: z.string().min(1, 'Choose a preferred date.'),
-  notes: z.string().trim().optional(),
+  where: z.string().min(1, 'Choose where.'),
+  name: z.string().trim().min(2, 'Enter your name.'),
+  gotra: z.string().trim().optional(),
+  email,
+  phone,
   website: trap,
 });
 export type BookingValues = z.input<typeof bookingSchema>;
 
-export const hallSchema = z.object({
-  name: z.string().trim().min(2, 'Enter your name.'),
-  phone,
-  email,
-  eventType: z.string().min(1, 'Choose an event type.'),
-  date: z.string().min(1, 'Choose a date.'),
-  guests: z.string().trim().optional(),
-  website: trap,
-});
-export type HallValues = z.input<typeof hallSchema>;

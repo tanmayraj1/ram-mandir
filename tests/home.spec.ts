@@ -14,7 +14,8 @@ test.describe('Home', () => {
     const ctx = await browser.newContext({ reducedMotion: 'reduce', viewport: { width: 1440, height: 900 } });
     const page = await ctx.newPage();
     await page.goto('/');
-    await page.waitForLoadState('networkidle');
+    await page.waitForLoadState('load');
+    await page.waitForTimeout(1200);
     const html = page.locator('html');
     await expect(html).not.toHaveClass(/js-motion/);
     await expect(html).not.toHaveClass(/lenis/);

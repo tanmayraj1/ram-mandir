@@ -15,7 +15,9 @@ for (const route of ROUTES) {
       const ctx = await browser.newContext({ reducedMotion: 'reduce' });
       const page = await ctx.newPage();
       await page.goto(route);
-      await page.waitForLoadState('networkidle');
+      // Not 'networkidle': in production the prefetch of a missing route (/login, phase 2) can stay open.
+      await page.waitForLoadState('load');
+      await page.waitForTimeout(1200);
       await expect(page.locator('html')).not.toHaveClass(/lenis/);
       const hidden = await page.evaluate(
         () =>
