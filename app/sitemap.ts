@@ -14,6 +14,8 @@ const routes = ['/', '/donate', '/courses', ...courses.map((c) => `/courses/${c.
   '/about',
   '/services',
   '/facilities',
+  '/programs',
+  '/gallery',
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
