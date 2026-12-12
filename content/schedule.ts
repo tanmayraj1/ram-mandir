@@ -79,3 +79,17 @@ export const aartiSummary = [
 ] as const;
 
 export const weeklySpecials = 'Mon Shiv Poojan · Tue Hanuman Poojan · Fri Devi Poojan';
+
+export const preetiBhojNote = 'Preeti Bhoj is served after the aarti on Sunday, Monday, Tuesday and Friday.';
+
+/** Monthly items as shown on the Timings page (the path and the pooja share a date). */
+export const monthlyTimings = [
+  { name: 'Sunderkand Path', date: '[DATE]' },
+  { name: 'Satya Narayan Pooja', date: '[DATE]' },
+  { name: 'Jalaram Bapa Satsang', date: '[DATE]' },
+] as const;
+
+export const visitGuidance = [
+  'Remove your shoes before entering the mandir.',
+  '[Dress and conduct guidance to confirm with the mandir office.]',
+] as const;

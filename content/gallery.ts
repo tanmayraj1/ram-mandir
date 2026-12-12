@@ -72,3 +72,10 @@ export const heroSlides = [
   { src: '/images/hall/hall-02.jpg', alt: 'A mandap with red and white flowers on the hall stage' },
   { src: '/images/hall/hall-05.jpg', alt: 'A red and gold mandap prepared for a ceremony' },
 ];
+
+/** Pandit Sharma's video messages (content.md). Individual video links to confirm; until then each opens the channel. */
+export const videoLibrary = [
+  { title: "Pandit Sharma's message for Shivratri", href: 'https://www.youtube.com/c/MississaugaRamMandir' },
+  { title: "Pandit Sharma's message for Navratri", href: 'https://www.youtube.com/c/MississaugaRamMandir' },
+  { title: "Pandit Sharma's message for New Year", href: 'https://www.youtube.com/c/MississaugaRamMandir' },
+] as const;

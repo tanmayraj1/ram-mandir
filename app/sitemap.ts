@@ -9,6 +9,8 @@ import { campaigns } from '@/content/campaigns';
 const routes = ['/', '/donate', '/courses', ...courses.map((c) => `/courses/${c.slug}`), '/events', ...events.map((e) => `/events/${e.slug}`),
   '/campaigns',
   ...campaigns.filter((c) => c.detail).map((c) => `/campaigns/${c.slug}`),
+  '/worship/timings',
+  '/live',
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

@@ -43,9 +43,7 @@ export const ticketSchema = z.object({
 export type TicketValues = z.input<typeof ticketSchema>;
 
 export const prayerSchema = z.object({
-  name: z.string().trim().min(2, 'Enter your name.'),
-  email,
-  request: z.string().trim().min(3, 'Write your prayer request.'),
+  request: z.string().trim().min(3, 'Write the names and occasion for the sankalp.'),
   website: trap,
 });
 export type PrayerValues = z.input<typeof prayerSchema>;
