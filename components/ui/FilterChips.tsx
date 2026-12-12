@@ -12,7 +12,7 @@ export function FilterChips<T extends string>({
   className,
 }: {
   label: string;
-  options: { id: T; label: string }[];
+  options: { id: T; label: string; tint?: 'forest' }[];
   value: T;
   onChange: (id: T) => void;
   tone?: 'white' | 'peach';
@@ -32,7 +32,9 @@ export function FilterChips<T extends string>({
               'min-h-11 rounded-full px-[22px] text-[15px] transition-colors duration-300',
               on
                 ? 'bg-saffron-600 font-semibold text-white'
-                : cn('font-medium text-ink-900 hover:bg-peach-100', tone === 'white' ? 'bg-white' : 'bg-peach-50'),
+                : o.tint === 'forest'
+                  ? 'bg-forest-100 font-semibold text-forest-900 hover:bg-mist'
+                  : cn('font-medium text-ink-900 hover:bg-peach-100', tone === 'white' ? 'bg-white' : 'bg-peach-50'),
             )}
           >
             {o.label}
