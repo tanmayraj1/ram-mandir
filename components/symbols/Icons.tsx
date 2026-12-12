@@ -47,6 +47,12 @@ export const PhoneIcon = ({ size = 16, ...r }: P) => (
     <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" />
   </svg>
 );
+export const MailIcon = ({ size = 16, ...r }: P) => (
+  <svg {...base(size, r)} fill="none" stroke="currentColor" strokeWidth="2">
+    <rect x="3" y="5" width="18" height="14" rx="2" />
+    <path d="m3 7 9 6 9-6" />
+  </svg>
+);
 export const UserIcon = ({ size = 16, ...r }: P) => (
   <svg {...base(size, r)} fill="none" stroke="currentColor" strokeWidth="2">
     <circle cx="12" cy="8" r="4" />

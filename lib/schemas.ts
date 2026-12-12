@@ -60,3 +60,11 @@ export const bookingSchema = z.object({
 });
 export type BookingValues = z.input<typeof bookingSchema>;
 
+
+export const pickupSchema = z.object({
+  name: z.string().trim().min(2, 'Enter your name.'),
+  phone,
+  email,
+  website: trap,
+});
+export type PickupValues = z.input<typeof pickupSchema>;
