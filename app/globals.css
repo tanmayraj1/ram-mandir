@@ -174,6 +174,22 @@
   .btn-dark:hover {
     background: rgb(255 255 255 / 0.12);
   }
+  /* White pill on saffron bands: the arrow circle turns saffron. */
+  .btn-white {
+    background: #fff;
+    color: var(--color-ink-900);
+    min-height: 52px;
+  }
+  .btn-white:hover {
+    background: var(--color-peach-50);
+    color: var(--color-ink-900);
+  }
+  .btn-white .ar {
+    width: 36px;
+    height: 36px;
+    background: var(--color-saffron-600);
+    color: #fff;
+  }
 
   /* Section label chip: pill with a 24px saffron circle holding a flame. */
   .chip {

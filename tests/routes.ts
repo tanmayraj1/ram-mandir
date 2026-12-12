@@ -1,0 +1,2 @@
+/** Every public route built so far. Each new page is added here and gets the shared checks. */
+export const ROUTES = ['/', '/donate'];

@@ -6,6 +6,7 @@ import { site } from '@/content/site';
 import { cn } from '@/lib/cn';
 import { ButtonLink } from '@/components/ui/Button';
 import { Chip } from '@/components/ui/Chip';
+import { SegmentedControl } from '@/components/ui/SegmentedControl';
 
 /**
  * Fund, frequency and amount selector. A guide only: it does not process payments. The gift itself is
@@ -46,22 +47,12 @@ export function DonateWidget({ headingLevel = 2 }: { headingLevel?: 2 | 3 }) {
           </button>
         ))}
       </fieldset>
-      <div role="group" aria-label="Frequency" className="flex w-max gap-2 rounded-full bg-peach-50 p-1">
-        {donationFrequencies.map((name, i) => (
-          <button
-            key={name}
-            type="button"
-            aria-pressed={freq === i}
-            onClick={() => setFreq(i)}
-            className={cn(
-              'min-h-11 rounded-full px-5 text-sm font-semibold transition-colors duration-300',
-              freq === i ? 'bg-forest-900 text-white' : 'bg-transparent text-ink-900',
-            )}
-          >
-            {name}
-          </button>
-        ))}
-      </div>
+      <SegmentedControl
+        label="Frequency"
+        options={donationFrequencies}
+        value={donationFrequencies[freq]!}
+        onChange={(v) => setFreq(donationFrequencies.indexOf(v))}
+      />
       <div role="group" aria-label="Amount in Canadian dollars" className="flex flex-wrap gap-2.5">
         {[...donationAmounts, 'custom' as const].map((a) => (
           <button

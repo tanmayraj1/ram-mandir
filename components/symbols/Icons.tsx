@@ -146,3 +146,9 @@ export const StarIcon = ({ size = 28, ...r }: P) => (
     <path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z" />
   </svg>
 );
+export const ShieldIcon = ({ size = 18, ...r }: P) => (
+  <svg {...base(size, r)} fill="none" stroke="currentColor" strokeWidth="2">
+    <path d="M12 3 4 6v6c0 4.5 3.4 8.2 8 9 4.6-.8 8-4.5 8-9V6z" />
+    <path d="m9 12 2 2 4-4" />
+  </svg>
+);

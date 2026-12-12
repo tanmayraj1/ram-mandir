@@ -3,7 +3,7 @@ import type { ReactNode } from 'react';
 import { cn } from '@/lib/cn';
 import { ArrowIcon } from '@/components/symbols/Icons';
 
-type Variant = 'primary' | 'outline' | 'on-dark';
+type Variant = 'primary' | 'outline' | 'on-dark' | 'white';
 
 interface ButtonLinkProps {
   href: string;
@@ -21,6 +21,7 @@ const variantClass: Record<Variant, string> = {
   primary: '',
   outline: 'btn-outline',
   'on-dark': 'btn-dark',
+  white: 'btn-white',
 };
 
 /** Pill button link: label then a 34px white circle holding the arrow. */
