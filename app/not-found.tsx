@@ -15,7 +15,7 @@ export default function NotFound() {
       <section className="mx-auto flex max-w-[800px] flex-col items-center gap-[18px] px-6 pt-10 pb-[110px] text-center">
         <div className="relative grid size-[min(320px,80vw)] place-items-center">
           <div className="absolute inset-0 grid place-items-center">
-            <Chakra size={320} color="#D63F0B" opacity={0.18} tilt={50} speed={30} />
+            <Chakra size={320} color="#D63F0B" opacity={0.18} tilt={50} speed={30} three />
           </div>
           <span aria-hidden="true" className="relative font-serif text-[110px] text-forest-900">
             404

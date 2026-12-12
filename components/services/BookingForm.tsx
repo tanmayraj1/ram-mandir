@@ -1,10 +1,10 @@
 'use client';
 
-import { zodResolver } from '@hookform/resolvers/zod';
 import { useEffect, useRef, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { bookingWhere, services } from '@/content/services';
-import { bookingSchema, type BookingValues } from '@/lib/schemas';
+import type { BookingValues } from '@/lib/schemas';
+import { lazyResolver } from '@/lib/lazy-resolver';
 import { Field, Honeypot } from '@/components/forms/Field';
 import { FormSuccess } from '@/components/forms/FormSuccess';
 import { ArrowIcon } from '@/components/symbols/Icons';
@@ -22,7 +22,7 @@ export function BookingForm() {
     setValue,
     formState: { errors },
   } = useForm<BookingValues>({
-    resolver: zodResolver(bookingSchema),
+    resolver: lazyResolver('bookingSchema'),
     defaultValues: { service: services[0]!.option, where: bookingWhere[0] },
   });
 

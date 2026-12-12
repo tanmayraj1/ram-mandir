@@ -1,12 +1,12 @@
 'use client';
 
-import { zodResolver } from '@hookform/resolvers/zod';
 import { useEffect, useRef, useState } from 'react';
 import { useForm, useWatch } from 'react-hook-form';
 import { modeLabel, type Course, type CourseMode } from '@/content/courses';
 import { isPlaceholder } from '@/content/placeholder';
 import { cn } from '@/lib/cn';
-import { enrollSchema, type EnrollValues } from '@/lib/schemas';
+import type { EnrollValues } from '@/lib/schemas';
+import { lazyResolver } from '@/lib/lazy-resolver';
 import { Field, Honeypot } from '@/components/forms/Field';
 import { FormSuccess } from '@/components/forms/FormSuccess';
 import { ButtonLink } from '@/components/ui/Button';
@@ -27,7 +27,7 @@ export function EnrollForm({ course }: { course: Course }) {
     control,
     formState: { errors },
   } = useForm<EnrollValues>({
-    resolver: zodResolver(enrollSchema),
+    resolver: lazyResolver('enrollSchema'),
     defaultValues: { mode: course.modes.includes('online') ? 'online' : 'mandir' },
   });
   const mode = useWatch({ control, name: 'mode' });

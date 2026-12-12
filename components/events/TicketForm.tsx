@@ -1,10 +1,10 @@
 'use client';
 
-import { zodResolver } from '@hookform/resolvers/zod';
 import { useEffect, useRef, useState } from 'react';
 import { Controller, useForm, useWatch } from 'react-hook-form';
 import type { TempleEvent } from '@/content/events';
-import { ticketSchema, type TicketValues } from '@/lib/schemas';
+import type { TicketValues } from '@/lib/schemas';
+import { lazyResolver } from '@/lib/lazy-resolver';
 import { Field, Honeypot } from '@/components/forms/Field';
 import { FormSuccess } from '@/components/forms/FormSuccess';
 import { ArrowIcon } from '@/components/symbols/Icons';
@@ -25,7 +25,7 @@ export function TicketForm({ event, calendarHref }: { event: TempleEvent; calend
     control,
     handleSubmit,
     formState: { errors },
-  } = useForm<TicketValues>({ resolver: zodResolver(ticketSchema), defaultValues: { people: 2 } });
+  } = useForm<TicketValues>({ resolver: lazyResolver('ticketSchema'), defaultValues: { people: 2 } });
   const people = useWatch({ control, name: 'people' }) ?? 1;
   useEffect(() => {
     if (booked) ref.current?.focus();

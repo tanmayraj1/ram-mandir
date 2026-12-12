@@ -1,4 +1,5 @@
 import type { CSSProperties } from 'react';
+import { Upgrade3D } from '@/components/three/Upgrade3D';
 import { CHAKRA_DOTS, CHAKRA_SPOKES, CHAKRA_TEETH } from './chakra-paths';
 
 export interface ChakraProps {
@@ -16,6 +17,8 @@ export interface ChakraProps {
   drift?: boolean;
   /** Home hero: rotates faster on scroll. */
   hero?: boolean;
+  /** Swap in the WebGL SudarshanChakra3D after load, on capable devices (the SVG stays as fallback). */
+  three?: boolean;
   className?: string;
   style?: CSSProperties;
 }
@@ -58,10 +61,29 @@ export function Chakra({
   scroll = false,
   drift = false,
   hero = false,
+  three = false,
   className,
   style,
 }: ChakraProps) {
   const px = typeof size === 'number' ? `${size}px` : size;
+  const svg = (
+    <div className="size-full" style={{ transform: `rotateX(${tilt}deg)`, transformStyle: 'preserve-3d' }}>
+      <div
+        className="size-full"
+        data-chakra-scroll={scroll ? '' : undefined}
+        data-hero-chakra={hero ? '' : undefined}
+        style={{ transformStyle: 'preserve-3d' }}
+      >
+        <div
+          className="spin relative size-full"
+          style={{ transformStyle: 'preserve-3d', animationDuration: `${speed}s` }}
+        >
+          <Face back />
+          <Face />
+        </div>
+      </div>
+    </div>
+  );
   return (
     <div
       aria-hidden="true"
@@ -69,19 +91,13 @@ export function Chakra({
       data-drift={drift ? '' : undefined}
       style={{ width: px, height: px, perspective: 900, opacity, color, pointerEvents: 'none', ...style }}
     >
-      <div className="size-full" style={{ transform: `rotateX(${tilt}deg)`, transformStyle: 'preserve-3d' }}>
-        <div
-          className="size-full"
-          data-chakra-scroll={scroll ? '' : undefined}
-          data-hero-chakra={hero ? '' : undefined}
-          style={{ transformStyle: 'preserve-3d' }}
-        >
-          <div className="spin relative size-full" style={{ transformStyle: 'preserve-3d', animationDuration: `${speed}s` }}>
-            <Face back />
-            <Face />
-          </div>
-        </div>
-      </div>
+      {three ? (
+        <Upgrade3D kind="chakra" options={{ color, tilt, speed, scroll, hero }}>
+          {svg}
+        </Upgrade3D>
+      ) : (
+        svg
+      )}
     </div>
   );
 }

@@ -1,10 +1,10 @@
 'use client';
 
-import { zodResolver } from '@hookform/resolvers/zod';
 import { useEffect, useRef, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { contactTopics } from '@/content/contact';
-import { contactSchema, type ContactValues } from '@/lib/schemas';
+import type { ContactValues } from '@/lib/schemas';
+import { lazyResolver } from '@/lib/lazy-resolver';
 import { Field, Honeypot } from '@/components/forms/Field';
 import { FormSuccess } from '@/components/forms/FormSuccess';
 import { ArrowIcon } from '@/components/symbols/Icons';
@@ -22,7 +22,7 @@ export function ContactForm() {
     setValue,
     getValues,
     formState: { errors },
-  } = useForm<ContactValues>({ resolver: zodResolver(contactSchema) });
+  } = useForm<ContactValues>({ resolver: lazyResolver('contactSchema') });
 
   useEffect(() => {
     const topic = new URLSearchParams(window.location.search).get('topic');

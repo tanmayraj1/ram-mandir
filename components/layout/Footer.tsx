@@ -28,7 +28,7 @@ export function Footer() {
   return (
     <footer className="on-dark relative overflow-hidden bg-footer text-[15px] leading-[1.6] text-footer-text">
       <div className="pointer-events-none absolute -top-[120px] -right-[140px]">
-        <Chakra size={520} color="#E0A526" opacity={0.08} tilt={30} speed={120} drift />
+        <Chakra size={520} color="#E0A526" opacity={0.08} tilt={30} speed={120} drift three />
       </div>
       <div className="relative mx-auto grid max-w-[1200px] grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-10 px-6 pt-20">
         <div className="flex flex-col gap-4">

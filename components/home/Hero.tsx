@@ -8,6 +8,7 @@ import { WaveEdge } from '@/components/symbols/Decor';
 import { FlameIcon, PlayIcon, PlayRoundIcon } from '@/components/symbols/Icons';
 import { ButtonLink } from '@/components/ui/Button';
 import { NextAartiText } from '@/components/layout/NextAarti';
+import { Upgrade3D } from '@/components/three/Upgrade3D';
 import { LiveModalButton } from './LiveModal';
 
 const step = (n: number) => ({ '--step': n }) as CSSProperties;
@@ -17,7 +18,10 @@ export function Hero() {
     <section className="on-dark relative grid min-h-[720px] grid-cols-[repeat(auto-fit,minmax(min(100%,560px),1fr))] bg-forest-900">
       <div className="relative flex flex-col justify-center gap-[22px] overflow-hidden px-6 pt-16 pb-14 sm:pt-[110px] sm:pr-14 sm:pb-[150px] sm:pl-[max(24px,calc(50vw-600px))]">
         <div className="pointer-events-none absolute -bottom-[120px] -left-[160px]">
-          <Chakra size={560} color="#E0A526" opacity={0.14} tilt={55} speed={70} hero />
+          <Chakra size={560} color="#E0A526" opacity={0.14} tilt={55} speed={70} hero three />
+        </div>
+        <div className="pointer-events-none absolute inset-0">
+          <Upgrade3D kind="petals" options={{ count: 160 }} />
         </div>
         <span data-hero-step="" style={step(0)} className="chip relative bg-forest-700 text-white">
           <i className="chip-dot text-white">
@@ -56,7 +60,7 @@ export function Hero() {
           className="card-lift relative mt-2.5 flex w-max max-w-full items-center gap-3.5 rounded-[20px] bg-white py-3 pr-[22px] pl-3 text-ink-900 no-underline hover:text-ink-900"
         >
           <span className="grid size-16 flex-none place-items-center rounded-2xl bg-peach-50">
-            <Diya size={56} />
+            <Diya size={56} three />
           </span>
           <NextAartiText variant="card" />
         </Link>

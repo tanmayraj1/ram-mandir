@@ -9,10 +9,10 @@ export function PageHero({ title, crumb, parent }: { title: string; crumb: strin
     <section className="on-dark relative flex min-h-[320px] flex-col items-center justify-center overflow-hidden bg-forest-900 px-6 pt-[72px] pb-[110px] text-center text-white sm:min-h-[400px] sm:pb-[120px]">
       <Toran className="absolute top-0 left-0" />
       <div className="absolute top-10 -left-[110px]">
-        <Chakra size={380} color="#E0A526" opacity={0.18} tilt={50} speed={80} />
+        <Chakra size={380} color="#E0A526" opacity={0.18} tilt={50} speed={80} three />
       </div>
       <div className="absolute -right-20 bottom-5">
-        <Chakra size={300} color="#FF7A3D" opacity={0.16} speed={60} scroll />
+        <Chakra size={300} color="#FF7A3D" opacity={0.16} speed={60} scroll three />
       </div>
       <TempleSilhouette
         className="absolute bottom-10 left-1/2 w-[640px] max-w-[90%] -translate-x-1/2"

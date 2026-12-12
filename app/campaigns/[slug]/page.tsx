@@ -107,9 +107,9 @@ export default async function CampaignPage({ params }: { params: Promise<{ slug:
       <section className="wrap pb-[100px]">
         <div data-reveal="" className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,420px),1fr))] overflow-hidden rounded-[32px] border border-line">
           <div className="relative grid min-h-[320px] place-items-center bg-forest-900 sm:min-h-[460px]" aria-hidden="true">
-            <Chakra size={300} color="#E0A526" opacity={0.3} tilt={50} />
+            <Chakra size={300} color="#E0A526" opacity={0.3} tilt={50} three />
             <div className="absolute">
-              <Diya size={160} />
+              <Diya size={160} three />
             </div>
           </div>
           <PledgePanel give={d.give} pledges={d.pledges} />

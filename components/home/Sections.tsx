@@ -383,7 +383,7 @@ export function LiveBand() {
   return (
     <section className="on-dark relative overflow-hidden bg-forest-900 py-[110px]">
       <div className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
-        <Chakra size={760} color="#E0A526" opacity={0.1} tilt={60} speed={90} />
+        <Chakra size={760} color="#E0A526" opacity={0.1} tilt={60} speed={90} three />
       </div>
       <div className="wrap relative flex flex-wrap items-center justify-between gap-10">
         <div className="flex max-w-[620px] flex-col gap-4">

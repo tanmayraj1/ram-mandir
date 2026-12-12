@@ -1,9 +1,9 @@
 'use client';
 
-import { zodResolver } from '@hookform/resolvers/zod';
 import { useEffect, useRef, useState } from 'react';
 import { useForm } from 'react-hook-form';
-import { prayerSchema, type PrayerValues } from '@/lib/schemas';
+import type { PrayerValues } from '@/lib/schemas';
+import { lazyResolver } from '@/lib/lazy-resolver';
 import { Field, Honeypot } from '@/components/forms/Field';
 import { FormSuccess } from '@/components/forms/FormSuccess';
 import { ArrowIcon } from '@/components/symbols/Icons';
@@ -16,7 +16,7 @@ export function PrayerForm() {
     register,
     handleSubmit,
     formState: { errors },
-  } = useForm<PrayerValues>({ resolver: zodResolver(prayerSchema) });
+  } = useForm<PrayerValues>({ resolver: lazyResolver('prayerSchema') });
   useEffect(() => {
     if (sent) ref.current?.focus();
   }, [sent]);

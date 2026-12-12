@@ -1,10 +1,10 @@
 'use client';
 
-import { zodResolver } from '@hookform/resolvers/zod';
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { useForm } from 'react-hook-form';
 import { products, type Product } from '@/content/store';
-import { pickupSchema, type PickupValues } from '@/lib/schemas';
+import type { PickupValues } from '@/lib/schemas';
+import { lazyResolver } from '@/lib/lazy-resolver';
 import { Field, Honeypot } from '@/components/forms/Field';
 import { FormSuccess } from '@/components/forms/FormSuccess';
 import { ArrowIcon, CloseIcon } from '@/components/symbols/Icons';
@@ -50,7 +50,7 @@ export function Store() {
     register,
     handleSubmit,
     formState: { errors },
-  } = useForm<PickupValues>({ resolver: zodResolver(pickupSchema) });
+  } = useForm<PickupValues>({ resolver: lazyResolver('pickupSchema') });
 
   const current: Cart = cart ?? (hydrated ? readCart() : {});
   const setCart = (update: (c: Cart) => Cart) => {
