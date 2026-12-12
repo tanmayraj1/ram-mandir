@@ -1,2 +1,2 @@
 /** Every public route built so far. Each new page is added here and gets the shared checks. */
-export const ROUTES = ['/', '/donate', '/courses', '/courses/tabla'];
+export const ROUTES = ['/', '/donate', '/courses', '/courses/tabla', '/events', '/events/diwali-show', '/events/shiv-poojan'];

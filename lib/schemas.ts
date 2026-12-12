@@ -36,6 +36,8 @@ export type ContactValues = z.input<typeof contactSchema>;
 export const ticketSchema = z.object({
   name: z.string().trim().min(2, 'Enter your name.'),
   email,
+  phone,
+  people: z.number().int().min(1).max(20),
   website: trap,
 });
 export type TicketValues = z.input<typeof ticketSchema>;
